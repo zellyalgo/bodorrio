@@ -1,1 +1,2273 @@
-AQUI AU NNOI HAY NADA :(
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>•·.·´¯`·.·• Boda María & Sergio - 26/06/2027 •·.·´¯`·.·• (L)</title>
+  <!-- Tailwind CSS para layout responsive fluido -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fuentes retro complementarias por si el dispositivo móvil no tiene Comic Sans o Tahoma nativas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,700&family=VT323&family=Anton&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================
+       ESTÉTICA Y2K / WINDOWS XP LUNA BLUE / MSN / PAINT / WINAMP
+       ========================================================== */
+    :root {
+      --xp-blue-top: #0a5bc4;
+      --xp-blue-mid: #2473eb;
+      --xp-blue-bot: #0446a6;
+      --xp-border: #003c9d;
+      --xp-bg: #ece9d8;
+      --msn-bg: #eef4fb;
+      --msn-border: #6b90c6;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      /* Cursor retro flecha pixelada */
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='white' stroke='black' stroke-width='1.8' d='M3 2l13 10.5-5.5 1 3.5 6.5-2.8 1.4-3.5-6.6L3 18.5z'/%3E%3C/svg%3E") 2 2, auto;
+    }
+
+    a, button, [role="button"], input[type="submit"], select, .cursor-pointer {
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath fill='white' stroke='black' stroke-width='1.6' d='M9 2v9H6v3h2v6h11v-8h-2v-2h-2V9h-2V2z'/%3E%3C/svg%3E") 8 2, pointer;
+    }
+
+    body {
+      font-family: 'Tahoma', 'Verdana', sans-serif;
+      /* Fondo Y2K pastel iridiscente inspirado en FormatoBueno1.jpg */
+      background: 
+        radial-gradient(circle at 12% 15%, rgba(255, 115, 226, 0.85) 0%, transparent 38%),
+        radial-gradient(circle at 88% 12%, rgba(0, 240, 255, 0.85) 0%, transparent 40%),
+        radial-gradient(circle at 50% 48%, rgba(167, 139, 250, 0.75) 0%, transparent 50%),
+        radial-gradient(circle at 18% 82%, rgba(52, 255, 148, 0.82) 0%, transparent 42%),
+        radial-gradient(circle at 85% 80%, rgba(255, 130, 209, 0.85) 0%, transparent 42%),
+        linear-gradient(135deg, #7465ff 0%, #37e8ff 33%, #ff82e2 66%, #45ff99 100%);
+      background-attachment: fixed;
+      color: #111;
+      overflow-x: hidden;
+      padding-bottom: 64px; /* Espacio para barra de tareas XP */
+    }
+
+    /* Fuente estilo Paint / Postal */
+    .font-paint {
+      font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive, sans-serif;
+    }
+
+    /* Fuente digital Winamp / Reloj */
+    .font-digital {
+      font-family: 'VT323', monospace;
+    }
+
+    /* Patrón de destellos Y2K de fondo */
+    .y2k-sparkles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .sparkle-item {
+      position: absolute;
+      animation: twinkle 3.2s infinite ease-in-out alternate;
+      user-select: none;
+    }
+
+    @keyframes twinkle {
+      0% { transform: scale(0.78) rotate(0deg); opacity: 0.65; }
+      100% { transform: scale(1.18) rotate(12deg); opacity: 1; }
+    }
+
+    /* Ventana clásica Windows XP Luna Blue */
+    .xp-window {
+      background-color: var(--xp-bg);
+      border: 3px solid var(--xp-border);
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      border-bottom-left-radius: 4px;
+      border-bottom-right-radius: 4px;
+      box-shadow: 
+        inset 1px 1px 0px rgba(255,255,255,0.6),
+        4px 6px 0px rgba(0, 24, 82, 0.35),
+        0 14px 30px rgba(0, 0, 0, 0.28);
+      position: relative;
+      z-index: 10;
+    }
+
+    .xp-titlebar {
+      background: linear-gradient(180deg, 
+        #3d95ff 0%, 
+        #0058e6 14%, 
+        #0054e3 55%, 
+        #0069ff 88%, 
+        #003eb3 100%);
+      color: #ffffff;
+      padding: 5px 8px 5px 10px;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-shadow: 1px 1px 1px #001f66;
+      font-weight: bold;
+      font-size: 13px;
+      letter-spacing: 0.2px;
+      user-select: none;
+      border-bottom: 1px solid #002e8a;
+    }
+
+    /* Botones de ventana XP (_, □, X) */
+    .xp-ctrl-btn {
+      width: 21px;
+      height: 21px;
+      border-radius: 3px;
+      border: 1px solid #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Tahoma', sans-serif;
+      font-weight: bold;
+      font-size: 12px;
+      line-height: 1;
+      color: white;
+      box-shadow: inset 0 1px 1px rgba(255,255,255,0.65), 0 1px 2px rgba(0,0,0,0.45);
+      transition: filter 0.12s;
+    }
+    .xp-ctrl-btn:hover {
+      filter: brightness(1.18);
+    }
+    .xp-ctrl-blue {
+      background: radial-gradient(circle at 30% 30%, #68aaff, #1861de 70%, #0942a8);
+    }
+    .xp-ctrl-red {
+      background: radial-gradient(circle at 30% 30%, #ff8d78, #e03a1e 70%, #a81903);
+    }
+
+    /* Botón clásico pulsable Windows XP */
+    .xp-button {
+      background: linear-gradient(180deg, #ffffff 0%, #f3f2ea 48%, #dedbd0 85%, #d1cfc2 100%);
+      border: 1px solid #003c74;
+      border-radius: 4px;
+      padding: 6px 14px;
+      color: #111;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px #fff, 0 1px 2px rgba(0,0,0,0.18);
+      transition: all 0.1s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .xp-button:hover {
+      box-shadow: inset 0 0 0 2px #f8b334, 0 1px 3px rgba(0,0,0,0.22);
+      background: linear-gradient(180deg, #ffffff 0%, #faf9f4 55%, #e8e5da 100%);
+    }
+    .xp-button:active {
+      background: #dbd7ca;
+      transform: translateY(1px);
+    }
+
+    /* Botón destacado XP verde/azul */
+    .xp-button-primary {
+      box-shadow: inset 0 0 0 2px #69aefc, 0 1px 2px rgba(0,0,0,0.2);
+    }
+
+    /* ==========================================================
+       WORDART CLÁSICO DE MICROSOFT OFFICE 2000 / XP
+       ========================================================== */
+    .wordart-wrap {
+      display: inline-block;
+      position: relative;
+      filter: drop-shadow(0px 3px 0px #ffffff) drop-shadow(3px 5px 0px rgba(0,0,0,0.45));
+    }
+
+    .wordart-nos-casamos {
+      font-family: 'Impact', 'Anton', 'Arial Black', sans-serif;
+      font-size: clamp(2rem, 5.5vw, 3.6rem);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ff1e8a 0%, #ff9900 22%, #ffee00 42%, #00e676 62%, #00c8ff 82%, #ff2ad4 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 2px #1a1a2e;
+      transform: rotate(-2.5deg) skewX(-4deg);
+      display: inline-block;
+      line-height: 1.08;
+      padding: 4px 10px;
+    }
+
+    .wordart-names {
+      font-family: 'Impact', 'Anton', 'Arial Black', sans-serif;
+      font-size: clamp(1.9rem, 4.8vw, 3.1rem);
+      letter-spacing: 1px;
+      background: linear-gradient(90deg, #ff2a85 0%, #ff57b9 20%, #00e1ff 48%, #00d67f 72%, #ff8800 90%, #ff2e55 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 1.8px #1b1b1b;
+      display: inline-block;
+      line-height: 1.1;
+      padding: 2px 8px;
+    }
+
+    .wordart-date {
+      font-family: 'Impact', 'Anton', 'Arial Black', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: 2px;
+      background: linear-gradient(180deg, #00f2ff 0%, #4df7ff 38%, #ff65d8 68%, #ff2a85 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 2px #102a5c;
+      display: inline-block;
+      line-height: 1.05;
+      padding: 2px 8px;
+    }
+
+    /* ==========================================================
+       ANIMACIÓN ZUMBIDO MSN MESSENGER
+       ========================================================== */
+    @keyframes msnBuzz {
+      0% { transform: translate(0, 0) rotate(0deg); }
+      10% { transform: translate(-11px, -7px) rotate(-1.5deg); }
+      20% { transform: translate(11px, 6px) rotate(1.5deg); }
+      30% { transform: translate(-12px, 5px) rotate(-1deg); }
+      40% { transform: translate(10px, -8px) rotate(1.5deg); }
+      50% { transform: translate(-9px, 7px) rotate(-1.5deg); }
+      60% { transform: translate(11px, -5px) rotate(1deg); }
+      70% { transform: translate(-8px, -6px) rotate(-1deg); }
+      80% { transform: translate(8px, 6px) rotate(1deg); }
+      90% { transform: translate(-5px, -3px) rotate(-0.5deg); }
+      100% { transform: translate(0, 0) rotate(0deg); }
+    }
+
+    .buzzing {
+      animation: msnBuzz 0.55s cubic-bezier(.36,.07,.19,.97) both;
+    }
+
+    /* ==========================================================
+       ESTILOS MS PAINT CLÁSICO
+       ========================================================== */
+    .paint-tool-btn {
+      width: 28px;
+      height: 28px;
+      background: #ece9d8;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      border-right: 1px solid #808080;
+      border-bottom: 1px solid #808080;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+    .paint-tool-btn.active {
+      background: #ffffff;
+      border-top: 1px solid #808080;
+      border-left: 1px solid #808080;
+      border-right: 1px solid #ffffff;
+      border-bottom: 1px solid #ffffff;
+      background-image: radial-gradient(#dcdcdc 1px, transparent 0);
+      background-size: 3px 3px;
+    }
+
+    .paint-dashed-box {
+      border: 2px dashed #4a4a4a;
+      position: relative;
+    }
+    .paint-handle {
+      width: 7px;
+      height: 7px;
+      background: #fff;
+      border: 1px solid #000;
+      position: absolute;
+    }
+
+    /* ==========================================================
+       ESTILOS EXCEL 2003
+       ========================================================== */
+    .excel-cell-header {
+      background: linear-gradient(180deg, #f7f6f0 0%, #dbd8c8 100%);
+      border-right: 1px solid #999;
+      border-bottom: 1px solid #999;
+      text-align: center;
+      font-size: 11px;
+      font-weight: bold;
+      color: #222;
+      user-select: none;
+    }
+    .excel-cell {
+      border-right: 1px solid #d0d7e5;
+      border-bottom: 1px solid #d0d7e5;
+      padding: 6px 8px;
+      background: #ffffff;
+      font-size: 13px;
+    }
+
+    /* ==========================================================
+       ESTILOS WINAMP CLÁSICO
+       ========================================================== */
+    .winamp-skin {
+      background: linear-gradient(180deg, #3a3d4d 0%, #1e202b 50%, #2a2d3d 100%);
+      border: 2px solid #6b7085;
+      box-shadow: inset 1px 1px 0 #8a90a8, 3px 5px 12px rgba(0,0,0,0.55);
+      color: #00ff44;
+    }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 18%; }
+      50% { height: 95%; }
+    }
+    .eq-bar {
+      width: 4px;
+      background: linear-gradient(180deg, #ff2a2a 0%, #ffee00 45%, #00ff44 100%);
+      animation: eqBounce 0.6s infinite ease-in-out;
+    }
+    .eq-paused .eq-bar {
+      animation-play-state: paused !important;
+      height: 15% !important;
+    }
+
+    /* ==========================================================
+       BARRA DE TAREAS WINDOWS XP FIJA ABAJO
+       ========================================================== */
+    .xp-taskbar {
+      background: linear-gradient(180deg, #3168d5 0%, #245edb 12%, #1941a5 88%, #122e7a 100%);
+      border-top: 1px solid #5996ff;
+      height: 42px;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.35);
+    }
+
+    .xp-start-btn {
+      background: linear-gradient(180deg, #62c462 0%, #3a9e3a 18%, #2e8b2e 82%, #1d631d 100%);
+      border-right: 2px solid #164f16;
+      border-top-right-radius: 12px;
+      border-bottom-right-radius: 12px;
+      height: 100%;
+      padding: 0 16px 0 10px;
+      color: white;
+      font-weight: bold;
+      font-style: italic;
+      font-size: 15px;
+      text-shadow: 1px 1px 2px #0f3d0f;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: inset 0 1px 1px rgba(255,255,255,0.55);
+      flex-shrink: 0;
+    }
+    .xp-start-btn:hover {
+      filter: brightness(1.1);
+    }
+
+    .xp-task-tab {
+      background: linear-gradient(180deg, #4b89ff 0%, #3672eb 50%, #2961d6 100%);
+      border: 1px solid #1b46a8;
+      border-radius: 3px;
+      color: white;
+      font-size: 12px;
+      padding: 4px 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+      transition: background 0.15s;
+    }
+    .xp-task-tab:hover, .xp-task-tab.active {
+      background: linear-gradient(180deg, #1d4eb5 0%, #174099 100%);
+      box-shadow: inset 1px 1px 3px rgba(0,0,0,0.45);
+    }
+
+    .xp-tray {
+      background: linear-gradient(180deg, #1691eb 0%, #0e7bd1 50%, #0b64b0 100%);
+      border-left: 1px solid #094985;
+      height: 100%;
+      padding: 0 12px;
+      color: white;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-shrink: 0;
+      box-shadow: inset 1px 1px 1px rgba(255,255,255,0.3);
+    }
+
+    /* Marquee suave años 2000 */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .winamp-marquee {
+      display: inline-block;
+      white-space: nowrap;
+      animation: marqueeScroll 11s linear infinite;
+    }
+
+    /* Scrollbar retro */
+    ::-webkit-scrollbar {
+      width: 14px;
+      height: 14px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ece9d8;
+      border-left: 1px solid #ccc;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(90deg, #cfddf5, #9ebbf0);
+      border: 1px solid #5980c9;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body class="selection:bg-pink-400 selection:text-white">
+
+  <!-- ==========================================================
+       DESTELLOS Y ESTRELLITAS PIXELADAS DE FONDO Y2K
+       ========================================================== -->
+  <div class="y2k-sparkles" aria-hidden="true">
+    <span class="sparkle-item text-white text-2xl" style="top: 4%; left: 5%; animation-delay: 0.1s;">✦</span>
+    <span class="sparkle-item text-pink-200 text-3xl" style="top: 10%; left: 92%; animation-delay: 0.8s;">✧</span>
+    <span class="sparkle-item text-yellow-200 text-xl" style="top: 22%; left: 3%; animation-delay: 1.4s;">★</span>
+    <span class="sparkle-item text-cyan-100 text-3xl" style="top: 34%; left: 96%; animation-delay: 0.4s;">✦</span>
+    <span class="sparkle-item text-pink-300 text-2xl" style="top: 48%; left: 2%; animation-delay: 1.9s;">♥</span>
+    <span class="sparkle-item text-yellow-100 text-2xl" style="top: 62%; left: 94%; animation-delay: 0.7s;">★</span>
+    <span class="sparkle-item text-white text-3xl" style="top: 76%; left: 4%; animation-delay: 1.2s;">✦</span>
+    <span class="sparkle-item text-pink-200 text-2xl" style="top: 88%; left: 93%; animation-delay: 2.1s;">♥</span>
+    <span class="sparkle-item text-cyan-200 text-xl" style="top: 15%; left: 48%; animation-delay: 1.6s;">✧</span>
+  </div>
+
+  <!-- Contenedor principal tipo Escritorio Windows XP -->
+  <main id="desktopWrapper" class="relative z-10 max-w-6xl mx-auto px-3 sm:px-6 pt-4 sm:pt-7 pb-16 space-y-8 sm:space-y-12">
+
+    <!-- ==========================================================
+         BARRA SUPERIOR RÁPIDA: ICONOS DE ESCRITORIO + WINAMP
+         ========================================================== -->
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+      
+      <!-- Iconos de acceso directo de Escritorio XP -->
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-5">
+        <a href="#invitacion" class="group flex flex-col items-center w-20 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">🖼️</div>
+          <span class="mt-1 text-xs font-bold text-white bg-blue-900/60 px-1.5 py-0.5 rounded shadow group-hover:bg-blue-700">Invitación.jpg</span>
+        </a>
+        <a href="#itinerario" class="group flex flex-col items-center w-20 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">🎨</div>
+          <span class="mt-1 text-xs font-bold text-white bg-blue-900/60 px-1.5 py-0.5 rounded shadow group-hover:bg-blue-700">Plan_Día.bmp</span>
+        </a>
+        <a href="#galeria" class="group flex flex-col items-center w-20 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">📂</div>
+          <span class="mt-1 text-xs font-bold text-white bg-blue-900/60 px-1.5 py-0.5 rounded shadow group-hover:bg-blue-700">Preboda.zip</span>
+        </a>
+        <a href="#info-util" class="group flex flex-col items-center w-20 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">📝</div>
+          <span class="mt-1 text-xs font-bold text-white bg-blue-900/60 px-1.5 py-0.5 rounded shadow group-hover:bg-blue-700">Leeme_Info.txt</span>
+        </a>
+        <a href="#transparencia" class="group flex flex-col items-center w-24 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">📊</div>
+          <span class="mt-1 text-xs font-bold text-white bg-blue-900/60 px-1.5 py-0.5 rounded shadow group-hover:bg-blue-700">Cuentas.xls</span>
+        </a>
+        <a href="#confirmar" class="group flex flex-col items-center w-24 text-center p-1.5 rounded hover:bg-blue-600/30 transition">
+          <div class="text-3xl drop-shadow">🦋</div>
+          <span class="mt-1 text-xs font-bold text-white bg-pink-600/90 px-1.5 py-0.5 rounded shadow group-hover:bg-pink-500 animate-pulse">Confirmar_MSN</span>
+        </a>
+      </div>
+
+      <!-- REPRODUCTOR ESTILO WINAMP 2000s -->
+      <div id="winampWidget" class="winamp-skin rounded w-full sm:w-96 p-2.5 select-none">
+        <div class="flex items-center justify-between text-[10px] text-gray-300 font-bold tracking-wider border-b border-gray-600 pb-1 mb-2">
+          <span class="flex items-center gap-1">⚡ WINAMP 2.91 — BODA EDITION</span>
+          <span class="text-yellow-400">128 kbps • 44 kHz</span>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <!-- Pantalla LED verde sobre negro -->
+          <div class="bg-black border border-gray-600 rounded px-2 py-1 flex-1 overflow-hidden">
+            <div class="flex items-center justify-between text-xs text-lime-400 font-digital">
+              <span id="winampStatus">[PLAYING]</span>
+              <span id="winampTime" class="text-base leading-none">03:32</span>
+            </div>
+            <div class="overflow-hidden w-full border-t border-gray-800 mt-0.5 pt-0.5">
+              <div id="winampTrack" class="winamp-marquee font-digital text-lg text-lime-400 leading-tight">
+                1. Las Ketchup - Aserejé.mp3 (03:32) *** TEMAZO OFICIAL ***
+              </div>
+            </div>
+          </div>
+
+          <!-- Ecualizador animado CSS -->
+          <div id="winampEq" class="bg-black border border-gray-600 rounded p-1.5 h-12 w-20 flex items-end justify-between gap-0.5">
+            <div class="eq-bar" style="animation-duration: 0.45s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.72s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.38s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.64s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.51s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.80s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.43s;"></div>
+            <div class="eq-bar" style="animation-duration: 0.59s;"></div>
+          </div>
+        </div>
+
+        <!-- Botones retro Winamp + Sonido sinte opcional -->
+        <div class="flex items-center justify-between mt-2 pt-1 border-t border-gray-700">
+          <div class="flex items-center gap-1">
+            <button onclick="prevTrack()" title="Anterior temazo" class="bg-gray-300 hover:bg-white text-black text-[11px] font-bold px-2 py-0.5 rounded-sm border border-gray-700 active:translate-y-0.5">|◀</button>
+            <button onclick="togglePlayWinamp()" id="winampPlayBtn" title="Play / Pausa" class="bg-gray-300 hover:bg-white text-black text-[11px] font-bold px-2.5 py-0.5 rounded-sm border border-gray-700 active:translate-y-0.5">▶ / ❚❚</button>
+            <button onclick="nextTrack()" title="Siguiente temazo" class="bg-gray-300 hover:bg-white text-black text-[11px] font-bold px-2 py-0.5 rounded-sm border border-gray-700 active:translate-y-0.5">▶|</button>
+          </div>
+          <button onclick="playRetroJingle()" class="text-[11px] bg-lime-900/70 hover:bg-lime-700 text-lime-300 border border-lime-500 px-2 py-0.5 rounded-sm flex items-center gap-1">
+            <span>🔊</span> Pitido Politécnico
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================
+         SECCIÓN 1 (HERO): VENTANA PRINCIPAL + MSN MESSENGER
+         ========================================================== -->
+    <section id="invitacion" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      
+      <!-- VENTANA PRINCIPAL: NUESTRA_BODA_FINAL_FINAL(1).jpg -->
+      <div class="lg:col-span-7 xp-window">
+        <div class="xp-titlebar">
+          <div class="flex items-center gap-2 truncate">
+            <span>🖼️</span>
+            <span id="heroWindowTitle" class="truncate">NUESTRA_BODA_FINAL_FINAL(1).jpg - Visor de bodorrios XP</span>
+          </div>
+          <div class="flex items-center gap-1 flex-shrink-0">
+            <button class="xp-ctrl-btn xp-ctrl-blue" title="Minimizar" onclick="showXpToast('¡No minimices el amor de María y Sergio! 💖')">_</button>
+            <button class="xp-ctrl-btn xp-ctrl-blue" title="Maximizar" onclick="openPhotoInViewer(0)">□</button>
+            <button class="xp-ctrl-btn xp-ctrl-red" title="Cerrar" onclick="showXpToast('Error 404: Imposible cerrar este sarao. ¡Te esperamos el 26/06/2027! 😎')">✕</button>
+          </div>
+        </div>
+
+        <!-- Barra de herramientas interna XP -->
+        <div class="bg-[#ece9d8] border-b border-gray-300 px-3 py-1.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex items-center gap-2">
+            <span class="font-semibold text-blue-900">📅 Sábado 26 de junio de 2027</span>
+            <span class="text-gray-400">|</span>
+            <span class="text-pink-700 font-bold">📍 Galapagar (Madrid)</span>
+          </div>
+          <button onclick="flipInvitationCard()" class="xp-button xp-button-primary !py-1 !px-2.5 !text-xs">
+            🔄 <span id="flipBtnText">Dar la vuelta a la postal (Ver reverso Paint)</span>
+          </button>
+        </div>
+
+        <!-- Contenido Hero con WordArt + Imagen de Invitación -->
+        <div class="p-3 sm:p-5 bg-gradient-to-b from-white via-sky-50 to-pink-50">
+          
+          <!-- Títulos WordArt Superiores -->
+          <div class="text-center mb-3">
+            <div class="wordart-wrap">
+              <h1 class="wordart-nos-casamos">¡NOS CASAMOS!</h1>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-purple-900 -mt-1">
+              ✨ (O mejor dicho: ¡nos juntamos a celebrarlo por todo lo alto!) ✨
+            </p>
+          </div>
+
+          <!-- Marco de la postal interactiva (Anverso / Reverso) -->
+          <div class="relative rounded-lg overflow-hidden border-2 border-blue-700 shadow-lg bg-slate-900">
+            <img 
+              id="heroInviteImg"
+              src="FormatoBueno1.jpg" 
+              alt="Invitación de boda de María y Sergio cabalgando sobre un labrador gigante en el río" 
+              class="w-full h-auto max-h-[470px] object-contain mx-auto transition-all duration-300"
+              onerror="this.onerror=null; this.src='https://placehold.co/900x650/38bdf8/ffffff?text=NUESTRA_BODA_FINAL_FINAL(1).jpg';"
+            />
+            <!-- Etiqueta esquina indicando cara actual -->
+            <span id="cardSideBadge" class="absolute top-2 right-2 bg-blue-700/90 text-white text-[11px] font-bold px-2.5 py-1 rounded border border-white shadow">
+              Cara A: Portada Oficial
+            </span>
+          </div>
+
+          <!-- Fila inferior: María & Sergio + Fecha WordArt + Cuenta Atrás XP -->
+          <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3 bg-white/85 border border-blue-200 rounded-lg p-3 shadow-inner">
+            <div class="text-center sm:text-left">
+              <div class="wordart-wrap">
+                <span class="wordart-names">María &amp; Sergio</span>
+              </div>
+              <div class="mt-0.5">
+                <span class="wordart-wrap">
+                  <span class="wordart-date">26/06/2027</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Widget Cuenta Atrás Estilo Escritorio 2000s -->
+            <div class="bg-[#102048] border-2 border-cyan-400 rounded-lg px-3 py-2 text-center shadow-md w-full sm:w-auto">
+              <div class="text-[10px] uppercase tracking-wider text-cyan-300 font-bold mb-1">
+                ⏳ Cuenta atrás para el 26/06/2027 (14:00h)
+              </div>
+              <div id="countdownDisplay" class="grid grid-cols-4 gap-1.5 font-digital text-lime-400">
+                <div class="bg-black/80 border border-cyan-800 rounded px-2 py-0.5">
+                  <div id="cdDays" class="text-2xl leading-none">--</div>
+                  <div class="text-[10px] text-gray-300 font-sans">DÍAS</div>
+                </div>
+                <div class="bg-black/80 border border-cyan-800 rounded px-2 py-0.5">
+                  <div id="cdHours" class="text-2xl leading-none">--</div>
+                  <div class="text-[10px] text-gray-300 font-sans">HORAS</div>
+                </div>
+                <div class="bg-black/80 border border-cyan-800 rounded px-2 py-0.5">
+                  <div id="cdMins" class="text-2xl leading-none">--</div>
+                  <div class="text-[10px] text-gray-300 font-sans">MIN</div>
+                </div>
+                <div class="bg-black/80 border border-cyan-800 rounded px-2 py-0.5">
+                  <div id="cdSecs" class="text-2xl leading-none">--</div>
+                  <div class="text-[10px] text-gray-300 font-sans">SEG</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- VENTANA MSN MESSENGER: ¡ESTO NO ES UNA BODA SERIA! + ZUMBIDO -->
+      <div id="msnHeroWindow" class="lg:col-span-5 xp-window">
+        <div class="xp-titlebar">
+          <div class="flex items-center gap-1.5 truncate">
+            <span>🦋</span>
+            <span class="truncate">MSN Messenger - Conversación con María y Sergio</span>
+          </div>
+          <div class="flex items-center gap-1 flex-shrink-0">
+            <button class="xp-ctrl-btn xp-ctrl-blue" onclick="triggerBuzz()">_</button>
+            <button class="xp-ctrl-btn xp-ctrl-blue" onclick="triggerBuzz()">□</button>
+            <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('¡No nos dejes en visto en el Messenger! 😂')">✕</button>
+          </div>
+        </div>
+
+        <!-- Cabecera clásica azulada de MSN Messenger 7.5 -->
+        <div class="bg-gradient-to-b from-[#d8e8fa] via-[#eef5fd] to-[#dce9f9] p-3 border-b border-[#9bbbe0]">
+          <div class="flex items-center gap-3">
+            <!-- Avatar MSN con marco -->
+            <div class="w-14 h-14 rounded border-2 border-[#5b87c4] bg-white p-0.5 shadow flex-shrink-0 overflow-hidden">
+              <img 
+                src="ImagenBolsillo.jpg" 
+                alt="Avatar MSN María y Sergio" 
+                class="w-full h-full object-cover rounded-sm"
+                onerror="this.onerror=null; this.src='https://placehold.co/100x100/ff66cc/ffffff?text=M%26S';"
+              />
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="font-bold text-xs sm:text-sm text-[#10346b] truncate">
+                •·.·´¯`·.·• mAriA &amp; sErGiO •·.·´¯`·.·• <span class="text-red-600">(L)</span>
+              </div>
+              <div class="text-xs text-green-700 font-semibold flex items-center gap-1 mt-0.5">
+                <span>🟢</span> Disponible (liándola parda)
+              </div>
+              <div class="text-[11px] text-gray-600 italic truncate mt-0.5">
+                🎵 Escuchando: Las Ketchup - Aserejé.mp3
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cuerpo de conversación MSN -->
+        <div class="p-3 sm:p-4 bg-[#f4f8fd] space-y-3">
+          
+          <div id="msnChatHistory" class="bg-white border border-[#8baad6] rounded p-3 h-[335px] overflow-y-auto space-y-3 text-[13px] leading-relaxed shadow-inner">
+            
+            <!-- Zumbido inicial -->
+            <div class="text-[#cc3300] font-bold bg-orange-50 border-l-4 border-orange-500 px-2.5 py-1.5 rounded-r">
+              🔊 (¡María y Sergio te han enviado un zumbido!)
+            </div>
+
+            <!-- Mensaje 1 -->
+            <div>
+              <div class="text-xs text-gray-500 font-semibold">mAriA &amp; sErGiO dice:</div>
+              <div class="font-paint text-base font-bold text-blue-900 ml-2">
+                ¿¿te vienes el sábado 26 de junio de 2027?? 👀🎉
+              </div>
+            </div>
+
+            <!-- Mensaje 2: AVISO IMPORTANTE (NO ES UNA BODA SERIA) -->
+            <div class="bg-yellow-50/90 border border-yellow-300 rounded-md p-2.5">
+              <div class="text-xs text-pink-700 font-bold mb-1">
+                ⚠️ SPOILER IMPORTANTE (léelo antes de comprarte una pamela):
+              </div>
+              <p class="text-gray-800">
+                Oye, que quede clarísimo desde ya: <strong>aunque esto tenga nombre de boda y salgamos vestidos de novios en las fotos, ¡NO es una boda seria ni protocolaria!</strong> 😂🙅‍♀️🙅‍♂️
+              </p>
+              <p class="text-gray-800 mt-1.5">
+                Para cuando llegue ese día <strong>ya estaremos casados oficialmente</strong>, así que en realidad lo que montamos es <strong>una gran comida de celebración con mucha gente a la que queremos</strong>.
+              </p>
+              <p class="text-purple-900 font-semibold mt-1.5">
+                Cero postureo, cero protocolos rígidos, muchas risas, comilona rica, bailoteo y muchísimas ganas de juntarnos todos. 💖🍻
+              </p>
+            </div>
+
+            <!-- Mensaje 3 -->
+            <div>
+              <div class="text-xs text-gray-500 font-semibold">mAriA &amp; sErGiO dice:</div>
+              <div class="text-gray-800 ml-2">
+                Baja para bichear el plan en Paint, las fotazas y confirmar en un minuto 👇✨
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Barra de iconos de MSN Messenger (Zumbido interactivo!) -->
+          <div class="bg-gradient-to-b from-[#e9f1fc] to-[#d2e2f7] border border-[#8baad6] rounded px-2.5 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5 text-sm">
+              <button onclick="sendQuickMsnReaction('😍 ¡Qué ganazas de sarao!')" title="Enviar guiño" class="hover:bg-white/80 px-1.5 py-0.5 rounded border border-transparent hover:border-blue-300">😊</button>
+              <button onclick="sendQuickMsnReaction('🍻 ¡Ahí estaremos dándolo todo!')" title="Brindar" class="hover:bg-white/80 px-1.5 py-0.5 rounded border border-transparent hover:border-blue-300">🍻</button>
+              <button onclick="sendQuickMsnReaction('❤️ ¡Vivan los novios! (L)')" title="Corazón MSN" class="hover:bg-white/80 px-1.5 py-0.5 rounded border border-transparent hover:border-blue-300">❤️</button>
+            </div>
+
+            <button 
+              onclick="triggerBuzz()" 
+              class="bg-gradient-to-b from-[#fff2cc] via-[#ffd966] to-[#f1c232] hover:brightness-105 active:translate-y-0.5 border border-[#b45f06] text-[#5b2c00] font-bold text-xs px-3 py-1.5 rounded shadow flex items-center gap-1.5"
+            >
+              <span>📳</span> ¡Enviar Zumbido!
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <a href="#confirmar" class="xp-button xp-button-primary w-full justify-center !py-2">
+              ✅ Ir a confirmar asistencia ahora
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN 2: ITINERARIO EN MS PAINT (itinerario_definitivo_ok.bmp)
+         ========================================================== -->
+    <section id="itinerario" class="xp-window">
+      <!-- Barra de título Paint -->
+      <div class="xp-titlebar">
+        <div class="flex items-center gap-2 truncate">
+          <span>🎨</span>
+          <span class="truncate">itinerario_definitivo_ok.bmp - Paint</span>
+        </div>
+        <div class="flex items-center gap-1 flex-shrink-0">
+          <button class="xp-ctrl-btn xp-ctrl-blue" onclick="showXpToast('Paint guardado en Mis Documentos 💾')">_</button>
+          <button class="xp-ctrl-btn xp-ctrl-blue" onclick="toggleSprayMode()">□</button>
+          <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('¿Guardar los cambios en itinerario_definitivo_ok.bmp? ¡Mejor vente a vivirlo! 🎨')">✕</button>
+        </div>
+      </div>
+
+      <!-- Barra de menú clásica MS Paint -->
+      <div class="bg-[#ece9d8] border-b border-gray-400 px-3 py-1 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-800 select-none">
+        <div class="flex items-center gap-3">
+          <span class="underline-offset-2"><u class=" decoration-1">A</u>rchivo</span>
+          <span><u class="decoration-1">E</u>dición</span>
+          <span><u class="decoration-1">V</u>er</span>
+          <span><u class="decoration-1">I</u>magen</span>
+          <span><u class="decoration-1">C</u>olores</span>
+          <span>A<u class="decoration-1">y</u>uda</span>
+        </div>
+
+        <!-- Controles interactivos para garabatear con Spray/Corazones en el lienzo -->
+        <div class="flex items-center gap-2">
+          <button 
+            id="togglePaintBtn"
+            onclick="toggleSprayMode()" 
+            class="xp-button !py-0.5 !px-2.5 !text-xs bg-pink-100"
+          >
+            🖌️ Modo Pintar Corazones: <strong id="sprayStateLabel" class="text-pink-700">OFF (Activar)</strong>
+          </button>
+          <button 
+            onclick="clearPaintCanvas()" 
+            class="xp-button !py-0.5 !px-2 !text-xs"
+            title="Limpiar garabatos para leer perfecto"
+          >
+            🧽 Limpiar lienzo
+          </button>
+        </div>
+      </div>
+
+      <!-- Cuerpo central de MS Paint: Barra lateral izquierda + Lienzo blanco -->
+      <div class="flex flex-col md:flex-row bg-[#808080] p-2 gap-2">
+        
+        <!-- Barra lateral izquierda de herramientas de MS Paint -->
+        <div class="bg-[#ece9d8] border border-gray-500 p-1.5 flex md:flex-col items-center justify-center md:justify-start gap-1 flex-shrink-0 select-none">
+          <div class="grid grid-cols-8 md:grid-cols-2 gap-1">
+            <button onclick="selectPaintTool('star')" class="paint-tool-btn" title="Selección libre">⭐</button>
+            <button onclick="selectPaintTool('box')" class="paint-tool-btn" title="Selección rectangular">⬜</button>
+            <button onclick="clearPaintCanvas()" class="paint-tool-btn" title="Borrador (Limpiar)">🧽</button>
+            <button onclick="activateSprayWithTool('💖')" class="paint-tool-btn" title="Relleno de amor">🪣</button>
+            <button onclick="activateSprayWithTool('✨')" class="paint-tool-btn" title="Cuentagotas brillo">💧</button>
+            <button onclick="activateSprayWithTool('🔍')" class="paint-tool-btn" title="Lupa">🔍</button>
+            <button id="toolPencil" onclick="activateSprayWithTool('pencil')" class="paint-tool-btn" title="Lápiz Paint">✏️</button>
+            <button id="toolBrush" onclick="activateSprayWithTool('❤️')" class="paint-tool-btn active" title="Pincel Corazones">🖌️</button>
+            <button id="toolSpray" onclick="activateSprayWithTool('spray')" class="paint-tool-btn" title="Aerógrafo / Spray 2000s">🥫</button>
+            <button onclick="toggleSprayMode()" class="paint-tool-btn font-serif font-bold" title="Texto Comic Sans">A</button>
+            <button onclick="activateSprayWithTool('⭐')" class="paint-tool-btn" title="Línea / Estrellitas">╱</button>
+            <button onclick="activateSprayWithTool('🎵')" class="paint-tool-btn" title="Curva musical">〰️</button>
+          </div>
+          <div class="hidden md:flex flex-col items-center justify-center border inset-shadow bg-white w-12 h-16 mt-2 p-1 text-center text-[10px] text-gray-600">
+            <span>Spray</span>
+            <span class="text-base">💖✨</span>
+          </div>
+        </div>
+
+        <!-- LIENZO BLANCO DE MS PAINT -->
+        <div id="paintCanvasContainer" class="relative flex-1 bg-white border-2 border-gray-700 shadow-inner p-4 sm:p-7 overflow-hidden">
+          
+          <!-- Canvas transparente superpuesto para pintar corazoncitos/spray sin bloquear enlaces cuando está OFF -->
+          <canvas 
+            id="paintOverlayCanvas" 
+            class="absolute inset-0 z-20 pointer-events-none"
+          ></canvas>
+
+          <!-- Decoraciones estilo spray Paint inspiradas en FormatoBueno2.jpg -->
+          <div class="pointer-events-none select-none" aria-hidden="true">
+            <span class="absolute top-3 left-4 text-red-500 text-2xl rotate-[-12deg]">❤️</span>
+            <span class="absolute top-4 right-8 text-pink-500 text-xl rotate-[15deg]">★</span>
+            <span class="absolute bottom-6 right-6 font-paint italic font-bold text-gray-700 text-lg">M&amp;S '27</span>
+            <span class="absolute bottom-8 left-6 text-sky-400 text-xl">★</span>
+          </div>
+
+          <!-- Recuadro de herramienta de texto discontinuo de Paint -->
+          <div class="paint-dashed-box p-4 sm:p-7 relative z-10 bg-white/85">
+            <!-- Cuadraditos tiradores del cuadro de texto Paint -->
+            <span class="paint-handle -top-1 -left-1"></span>
+            <span class="paint-handle -top-1 left-1/2 -translate-x-1/2"></span>
+            <span class="paint-handle -top-1 -right-1"></span>
+            <span class="paint-handle top-1/2 -left-1 -translate-y-1/2"></span>
+            <span class="paint-handle top-1/2 -right-1 -translate-y-1/2"></span>
+            <span class="paint-handle -bottom-1 -left-1"></span>
+            <span class="paint-handle -bottom-1 left-1/2 -translate-x-1/2"></span>
+            <span class="paint-handle -bottom-1 -right-1"></span>
+
+            <!-- Encabezado del Itinerario -->
+            <div class="text-center mb-6 font-paint">
+              <span class="inline-block bg-yellow-200 border-2 border-black px-3 py-0.5 text-xs sm:text-sm font-bold uppercase tracking-wide rotate-[-1deg]">
+                📅 SÁBADO 26 DE JUNIO DE 2027
+              </span>
+              <h2 class="text-2xl sm:text-4xl font-bold text-gray-900 mt-2">
+                ✨ El Planazo del Día (Paso a Paso) ✨
+              </h2>
+              <p class="text-sm sm:text-base text-gray-700 mt-1">
+                (Puedes activar el botón <strong>"Modo Pintar Corazones"</strong> arriba para decorar este lienzo con spray 🎨)
+              </p>
+            </div>
+
+            <!-- Las 3 paradas del horario -->
+            <div class="space-y-6 font-paint">
+              
+              <!-- 14:00 LA SANTINA -->
+              <div class="border-2 border-blue-700 rounded-lg p-4 sm:p-5 bg-sky-50/80 shadow-sm relative">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-dotted border-blue-300 pb-2 mb-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="bg-blue-600 text-white font-bold text-lg sm:text-xl px-3 py-1 rounded border border-black shadow-sm">
+                      14:00
+                    </span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-blue-950">
+                      🍽️ Comida rica en La Santina
+                    </h3>
+                  </div>
+                  <span class="text-xs font-bold uppercase bg-green-200 text-green-900 px-2.5 py-1 rounded border border-green-700 self-start sm:self-center">
+                    1ª Parada: Ponerse las botas
+                  </span>
+                </div>
+
+                <p class="text-gray-800 text-base leading-relaxed mb-2">
+                  Nos juntamos puntuales y con hambre para disfrutar de una buena comilona todos juntos, brindar como señores, echarnos las primeras carcajadas y arrancar la fiesta como se merece.
+                </p>
+                <p class="text-sm font-bold text-gray-700 mb-3 flex items-start gap-1.5">
+                  <span>📍</span>
+                  <span>Dirección: <em>Carretera Las Rozas - El Escorial, km 15,500, 28260 Galapagar, Madrid</em></span>
+                </p>
+
+                <a 
+                  href="https://maps.google.com/maps?sca_esv=4840bec288ff1e54&udm&fvr=1&pvq=CgsvZy8xdGR4eDlxcA&vet=10CAAQoqAOahcKEwiYtJSKwLWYAxUAAAAAHQAAAAAQCw..i&cs=1&um=1&ie=UTF-8&fb=1&gl=es&sa=X&ftid=0xd4175e8c5de796d:0x6cce7eca478164b8" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="xp-button xp-button-primary font-sans relative z-30"
+                >
+                  🗺️ Abrir ubicación de La Santina en Google Maps
+                </a>
+              </div>
+
+              <!-- 17:00 EL RANCHO -->
+              <div class="border-2 border-pink-600 rounded-lg p-4 sm:p-5 bg-pink-50/80 shadow-sm relative">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-dotted border-pink-300 pb-2 mb-3">
+                  <div class="flex items-center gap-2.5">
+                    <span class="bg-pink-600 text-white font-bold text-lg sm:text-xl px-3 py-1 rounded border border-black shadow-sm">
+                      17:00
+                    </span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-pink-950">
+                      💃🕺 Bailoteo en El Rancho
+                    </h3>
+                  </div>
+                  <span class="text-xs font-bold uppercase bg-yellow-200 text-yellow-900 px-2.5 py-1 rounded border border-yellow-700 self-start sm:self-center">
+                    2ª Parada: Darlo TODO
+                  </span>
+                </div>
+
+                <p class="text-gray-800 text-base leading-relaxed mb-2">
+                  Cambiamos de cuartel general muy cerquita para bajar la comida dándolo absolutamente todo en la pista: temazos dosmileros y actuales, copichuelas, charleta al fresco y cero vergüenza.
+                </p>
+                <p class="text-sm font-bold text-gray-700 mb-3 flex items-start gap-1.5">
+                  <span>📍</span>
+                  <span>Dirección: <em>Calle del Canario 19 (Los Ranchos, Galapagar)</em></span>
+                </p>
+
+                <a 
+                  href="https://maps.app.goo.gl/TQDBkemjgJPzB2Hk8" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="xp-button xp-button-primary font-sans relative z-30"
+                >
+                  🗺️ Abrir ubicación de El Rancho en Google Maps
+                </a>
+              </div>
+
+              <!-- 00:00 PA TU CASA :) -->
+              <div class="border-2 border-purple-700 rounded-lg p-4 sm:p-5 bg-purple-50/80 shadow-sm relative">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b-2 border-dotted border-purple-300 pb-2 mb-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="bg-purple-700 text-white font-bold text-lg sm:text-xl px-3 py-1 rounded border border-black shadow-sm">
+                      00:00
+                    </span>
+                    <h3 class="text-xl sm:text-2xl font-bold text-purple-950">
+                      🌙 Pa tu casa :)
+                    </h3>
+                  </div>
+                  <span class="text-xs font-bold uppercase bg-purple-200 text-purple-900 px-2.5 py-1 rounded border border-purple-700 self-start sm:self-center">
+                    Fin de fiesta triunfal
+                  </span>
+                </div>
+
+                <p class="text-gray-800 text-base leading-relaxed">
+                  A medianoche cerramos el chiringuito como Cenicienta, pero bien cenados, bailados y con el corazón llenísimo. ¡Abrazos finales y cada mochuelo a su olivo a descansar! 🛌💤
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paleta inferior clásica de cuadraditos de colores de MS Paint -->
+      <div class="bg-[#ece9d8] border-t border-gray-400 p-2 flex flex-wrap items-center justify-between gap-3 select-none">
+        <div class="text-[11px] text-gray-600">
+          Para obtener Ayuda, haz clic en el menú Ayuda o pregúntanos con una caña en la mano.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN 3: GALERÍA DE FOTOS PREBODA + INVITACIÓN (VISOR XP)
+         ========================================================== -->
+    <section id="galeria" class="xp-window">
+      <div class="xp-titlebar">
+        <div class="flex items-center gap-2 truncate">
+          <span>📸</span>
+          <span class="truncate">Mis imágenes\Preboda_100%_real_no_fake - Visor de imágenes y fax de Windows</span>
+        </div>
+        <div class="flex items-center gap-1 flex-shrink-0">
+          <button class="xp-ctrl-btn xp-ctrl-blue">_</button>
+          <button class="xp-ctrl-btn xp-ctrl-blue" onclick="togglePhotoFullscreen()">□</button>
+          <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('¡Fotazas protegidas contra borrado accidental! 😎')">✕</button>
+        </div>
+      </div>
+
+      <!-- Barra de ruta estilo Explorador de Windows XP -->
+      <div class="bg-[#ece9d8] border-b border-gray-300 px-3 py-1.5 flex flex-wrap items-center gap-2 text-xs">
+        <span class="text-gray-600 font-semibold">Dirección:</span>
+        <div class="bg-white border border-gray-400 px-2 py-0.5 flex-1 rounded-sm flex items-center gap-1.5 truncate font-mono text-[11px]">
+          <span>📁</span>
+          <span id="viewerFilePath" class="truncate">C:\Documents and Settings\Maria_y_Sergio\Mis imágenes\Preboda_100%_real_no_fake\NUESTRA_BODA_FINAL_FINAL(1).jpg</span>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-6 bg-[#eef2f7] grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        
+        <!-- VISOR GRANDE PRINCIPAL -->
+        <div class="lg:col-span-8 bg-white border border-gray-400 rounded shadow-inner p-3 flex flex-col items-center">
+          <div class="w-full h-[320px] sm:h-[450px] bg-[#1e2229] rounded flex items-center justify-center overflow-hidden p-2 relative">
+            <img 
+              id="mainGalleryImage"
+              src="FormatoBueno1.jpg" 
+              alt="Foto seleccionada de la galería de María y Sergio" 
+              class="max-w-full max-h-full object-contain transition-transform duration-300"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x600/2473eb/ffffff?text=Foto+Preboda+M%26S';"
+            />
+          </div>
+
+          <!-- Pie descriptivo de la foto -->
+          <div class="w-full mt-3 text-center bg-[#f7f6f0] border border-gray-300 rounded px-3 py-2">
+            <div id="mainGalleryFilename" class="font-bold text-blue-900 text-sm">
+              NUESTRA_BODA_FINAL_FINAL(1).jpg
+            </div>
+            <p id="mainGalleryCaption" class="text-xs sm:text-sm text-gray-700 mt-0.5">
+              La invitación oficial cabalgando hacia el altar acuático sobre nuestro fiel corcel perruno.
+            </p>
+          </div>
+
+          <!-- Controles clásicos inferiores del Visor de imágenes de Windows XP -->
+          <div class="mt-3 flex flex-wrap items-center justify-center gap-2">
+            <button onclick="changeGalleryPhoto(-1)" class="xp-button" title="Imagen anterior">
+              ⬅️ Anterior
+            </button>
+            <button onclick="changeGalleryPhoto(1)" class="xp-button xp-button-primary" title="Imagen siguiente">
+              Siguiente ➡️
+            </button>
+            <button onclick="rotateGalleryPhoto(-90)" class="xp-button" title="Girar a la izquierda">
+              ↪️ Girar Izq.
+            </button>
+            <button onclick="rotateGalleryPhoto(90)" class="xp-button" title="Girar a la derecha">
+              ↩️ Girar Der.
+            </button>
+            <button onclick="togglePhotoFullscreen()" class="xp-button" title="Ver en pantalla grande">
+              🔍 Pantalla Completa
+            </button>
+          </div>
+        </div>
+
+        <!-- CUADRÍCULA DE MINIATURAS DE LA CARPETA -->
+        <div class="lg:col-span-4 bg-white border border-gray-400 rounded p-3">
+          <div class="text-xs font-bold text-blue-900 border-b border-gray-200 pb-2 mb-3 flex items-center justify-between">
+            <span>📂 Archivos en esta carpeta (5 objetos)</span>
+            <span class="text-[11px] text-gray-500">Vista Miniaturas</span>
+          </div>
+
+          <div id="galleryThumbnails" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-3">
+            <!-- Generado dinámicamente en JS para mantener sincronía limpia -->
+          </div>
+
+          <div class="mt-4 bg-blue-50 border border-blue-200 rounded p-2.5 text-xs text-blue-950">
+            💡 <strong>Consejo de Clippy:</strong> Haz clic en cualquier miniatura para abrir nuestras fotos de preboda 100% reales sin Photoshop (guiño, guiño 😉).
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN 4: INFO IMPORTANTE — ROPA CÓMODA + APARCAMIENTO
+         ========================================================== -->
+    <section id="info-util" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- VENTANA 1: BLOC DE NOTAS XP - ROPA CÓMODA -->
+      <div class="xp-window flex flex-col">
+        <div class="xp-titlebar">
+          <div class="flex items-center gap-2 truncate">
+            <span>📝</span>
+            <span class="truncate">leeme_ropa_comoda.txt - Bloc de notas</span>
+          </div>
+          <div class="flex items-center gap-1 flex-shrink-0">
+            <button class="xp-ctrl-btn xp-ctrl-blue">_</button>
+            <button class="xp-ctrl-btn xp-ctrl-blue">□</button>
+            <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('Recuerda: ¡prohibido sufrir con los zapatos! 👟')">✕</button>
+          </div>
+        </div>
+
+        <!-- Menú Bloc de notas -->
+        <div class="bg-[#ece9d8] border-b border-gray-300 px-3 py-1 flex items-center gap-3 text-xs text-gray-700 select-none">
+          <span>Archivo</span>
+          <span>Edición</span>
+          <span>Formato</span>
+          <span>Ver</span>
+          <span>Ayuda</span>
+        </div>
+
+        <!-- Contenido Bloc de Notas -->
+        <div class="p-5 bg-white flex-1 font-mono text-sm leading-relaxed text-gray-900 border-t border-gray-200">
+          <div class="inline-block bg-green-100 text-green-900 border border-green-500 px-2.5 py-1 rounded font-sans font-bold text-xs mb-3">
+            👕👟 DRESS CODE OFICIAL: ¡ROPA CÓMODA!
+          </div>
+
+          <p class="mb-3">
+            =============================================<br/>
+            NORMA Nº 1 DEL DÍA: VENIR SÚPER CÓMODO/A<br/>
+            =============================================
+          </p>
+
+          <p class="mb-3 font-sans text-[14px]">
+            Lo único verdaderamente obligatorio este día es <strong>venir con ropa cómoda</strong>. Nada de sufrir con tacones imposibles que se clavan, corbatas que cortan la respiración o trajes de pingüino pasando calor si no te apetece nada.
+          </p>
+
+          <p class="mb-3 font-sans text-[14px]">
+            Piensa que es <strong>finales de junio en Galapagar (26 de junio)</strong>: ven guapo/a totalmente a tu rollo, fresquito/a y, sobre todo, con <strong>calzado todoterreno apto para darlo todo en el bailoteo de El Rancho</strong>.
+          </p>
+
+          <div class="bg-yellow-50 border-l-4 border-yellow-400 p-2.5 font-sans text-xs text-gray-800 mt-4">
+            ✨ <strong>Resumen rápido:</strong> Zapatillas, sandalias cómodas, vestidos fresquitos, camisas sueltas... ¡Como mejor te sientas para comer rico y bailar hasta las 00:00!
+          </div>
+        </div>
+      </div>
+
+      <!-- VENTANA 2: AVISO DEL SISTEMA XP - APARCAMIENTO -->
+      <div class="xp-window flex flex-col">
+        <div class="xp-titlebar">
+          <div class="flex items-center gap-2 truncate">
+            <span>🚗</span>
+            <span class="truncate">Aviso del Sistema - Aparcamiento_Tetris.exe</span>
+          </div>
+          <div class="flex items-center gap-1 flex-shrink-0">
+            <button class="xp-ctrl-btn xp-ctrl-blue">_</button>
+            <button class="xp-ctrl-btn xp-ctrl-blue">□</button>
+            <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('¡Compartir coche da +100 puntos de buen rollo! 🚙')">✕</button>
+          </div>
+        </div>
+
+        <div class="p-5 bg-[#ece9d8] flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start gap-3.5 bg-white border border-gray-400 rounded p-4 shadow-sm">
+              <div class="text-4xl flex-shrink-0">⚠️</div>
+              <div>
+                <h3 class="font-bold text-base text-blue-950 mb-1.5">
+                  Aparcamiento: ¡Cuantos menos coches, mucho mejor!
+                </h3>
+                <p class="text-sm text-gray-800 leading-relaxed mb-2.5">
+                  Según se vaya acercando la fecha os iremos diciendo con chincheta exacta <strong>dónde se puede aparcar mejor</strong> tanto en la zona de comida como en El Rancho.
+                </p>
+                <p class="text-sm text-gray-800 leading-relaxed">
+                  Eso sí, <strong>se agradece muchísimo que traigáis cuantos menos coches mejor</strong>. Os animamos a montar la <em>"Operación Tetris de Coches"</em>: compartir asientos entre amigos/familia, organizar grupitos desde Madrid o veniros juntos.
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-4 bg-blue-50 border border-blue-300 rounded p-3 text-xs text-blue-950 leading-relaxed">
+              💡 <strong>Tip pro en el formulario:</strong> Abajo, en las observaciones de confirmación, puedes dejarnos puesto si tienes huecos libres en tu coche o si buscas hueco para que ayudemos a hacer <em>match</em> automovilístico.
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-gray-300 flex justify-end gap-2">
+            <a href="#confirmar" class="xp-button xp-button-primary">
+              🚙 Apuntarme / Comentar huecos de coche
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN 5: REGALOS / PORTAL DE TRANSPARENCIA (EXCEL 2003)
+         ========================================================== -->
+    <section id="transparencia" class="xp-window">
+      <div class="xp-titlebar">
+        <div class="flex items-center gap-2 truncate">
+          <span>📊</span>
+          <span class="truncate">portal_transparencia_boda.xls - Microsoft Excel 2003</span>
+        </div>
+        <div class="flex items-center gap-1 flex-shrink-0">
+          <button class="xp-ctrl-btn xp-ctrl-blue">_</button>
+          <button class="xp-ctrl-btn xp-ctrl-blue">□</button>
+          <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('Excel guardado. ¡El cariño no cotiza en bolsa! 💚')">✕</button>
+        </div>
+      </div>
+
+      <!-- Barra de fórmulas clásica Excel 2003 -->
+      <div class="bg-[#ece9d8] border-b border-gray-400 px-2 py-1 text-xs flex flex-wrap items-center gap-2 select-none">
+        <span class="bg-white border border-gray-500 px-3 py-0.5 font-mono">B2</span>
+        <span class="italic font-serif font-bold text-gray-700 px-1">fx</span>
+        <div class="bg-white border border-gray-500 px-2 py-0.5 flex-1 font-mono text-[12px] text-green-900 truncate">
+          =SI(REGALO="Emotivo_de_corazon"; "¡¡NOS HACE MILLONARIOS DE FELICIDAD!!"; "Transferencia_también_abierta_gracias")
+        </div>
+      </div>
+
+      <!-- Hoja de cálculo Excel -->
+      <div class="overflow-x-auto bg-white">
+        <div class="min-w-[300px]">
+          <!-- Cabecera columnas A B C -->
+          <div class="grid grid-cols-12">
+            <div class="col-span-1 excel-cell-header py-1"></div>
+            <div class="col-span-4 excel-cell-header py-1">A</div>
+            <div class="col-span-7 excel-cell-header py-1">B</div>
+          </div>
+
+          <!-- Fila 1 -->
+          <div class="grid grid-cols-12">
+            <div class="col-span-1 excel-cell-header flex items-center justify-center">1</div>
+            <div class="col-span-4 excel-cell font-bold bg-green-50 text-green-950">
+              🎁 ¿Qué preferimos de regalo?
+            </div>
+            <div class="col-span-7 excel-cell bg-green-50/40 leading-relaxed">
+              De corazón: <strong>preferimos algo emotivo</strong>. Una carta escrita con cariño, un recuerdo nuestro, algo hecho a mano, una foto con historia o una broma currada que nos saque una lagrimilla (o una carcajada). ¡Eso es lo que guardaremos toda la vida! 💖
+            </div>
+          </div>
+
+          <!-- Fila 2 -->
+          <div class="grid grid-cols-12">
+            <div class="col-span-1 excel-cell-header flex items-center justify-center">2</div>
+            <div class="col-span-4 excel-cell font-bold text-blue-950">
+              📈 Portal de Transparencia (.xls)
+            </div>
+            <div class="col-span-7 excel-cell leading-relaxed">
+              Como nos gusta ir de frente y con humor, <strong>vamos a compartir un Excel real con los gastos de la boda</strong> en modo Portal de Transparencia total para quien tenga curiosidad por ver cuánto cuesta montar este tinglado.
+            </div>
+          </div>
+
+          <!-- Fila 3 -->
+          <div class="grid grid-cols-12">
+            <div class="col-span-1 excel-cell-header flex items-center justify-center">3</div>
+            <div class="col-span-4 excel-cell font-bold text-purple-950">
+              💸 ¿Transferencias abiertas?
+            </div>
+            <div class="col-span-7 excel-cell leading-relaxed">
+              ¡Sí! Aunque lo emotivo sea nuestro favorito, <strong>las transferencias también están totalmente abiertas</strong> para quien se sienta más cómodo así o le apetezca echarnos un cable con la fiesta. Cero obligación, mil gracias siempre.
+            </div>
+          </div>
+
+          <!-- Fila 4: Botones de acción Excel -->
+          <div class="grid grid-cols-12">
+            <div class="col-span-1 excel-cell-header flex items-center justify-center">4</div>
+            <div class="col-span-11 excel-cell bg-[#f9fafb] py-4">
+              <div class="flex flex-wrap items-center gap-3">
+                <button onclick="toggleExcelConstruction()" class="xp-button xp-button-primary">
+                  📊 Ver Excel de Gastos (Portal de Transparencia)
+                </button>
+                <button onclick="toggleBankDetails()" class="xp-button">
+                  🏦 Consultar datos de Transferencia / Bizum
+                </button>
+              </div>
+
+              <!-- Panel desplegable: En construcción años 2000 -->
+              <div id="excelConstructionBox" class="hidden mt-4 bg-yellow-100 border-2 border-dashed border-amber-600 rounded p-3.5 text-gray-900">
+                <div class="flex items-center gap-3">
+                  <span class="text-3xl animate-bounce">👷‍♂️🚧</span>
+                  <div>
+                    <div class="font-bold text-sm uppercase text-amber-900">
+                      [PÁGINA EN CONSTRUCCIÓN - PRÓXIMAMENTE EXCEL OFICIAL]
+                    </div>
+                    <p class="text-xs sm:text-sm mt-1">
+                      Estamos terminando de cuadrar las facturas de croquetas, barra libre y alquiler de corcel acuático. ¡En cuanto esté cerrado actualizaremos aquí mismo el enlace directo al Excel del Portal de Transparencia!
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel desplegable: Datos bancarios / Transferencia -->
+              <div id="bankDetailsBox" class="hidden mt-4 bg-blue-50 border border-blue-400 rounded p-3.5 text-blue-950">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <div class="font-bold text-sm flex items-center gap-1.5">
+                      <span>💳</span> Cuenta para transferencias / aportaciones voluntarias:
+                    </div>
+                    <div id="ibanText" class="font-mono text-xs sm:text-sm bg-white border border-blue-300 px-2.5 py-1.5 rounded mt-1.5 select-all">
+                      ESXX XXXX XXXX XXXX XXXX XXXX (Próximamente — o pídenos cuenta/Bizum por WhatsApp)
+                    </div>
+                    <p class="text-xs text-gray-600 mt-1">
+                      Titulares: María &amp; Sergio • Concepto sugerido: <em>"Para croquetas y bailoteo + Tu Nombre"</em>
+                    </p>
+                  </div>
+                  <button onclick="copyIbanToClipboard()" class="xp-button self-start sm:self-center flex-shrink-0">
+                    📋 Copiar datos
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pestañas inferiores de hojas de Excel 2003 -->
+      <div class="bg-[#ece9d8] border-t border-gray-400 px-3 py-1 flex items-center justify-between text-[11px] select-none">
+        <div class="flex items-center gap-1">
+          <span class="bg-white border border-b-0 border-gray-500 px-2.5 py-0.5 font-bold text-black shadow-sm">Hoja1_Transparencia</span>
+          <span class="bg-[#dcd9c6] border border-gray-500 px-2.5 py-0.5 text-gray-600 cursor-pointer" onclick="toggleExcelConstruction()">Hoja2_Croquetas</span>
+          <span class="bg-[#dcd9c6] border border-gray-500 px-2.5 py-0.5 text-gray-600 cursor-pointer" onclick="toggleBankDetails()">Hoja3_Hucha</span>
+        </div>
+        <span class="text-green-800 font-bold">Listo • NUM</span>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN 6: FORMULARIO DE CONFIRMACIÓN (RSVP MSN MESSENGER)
+         ========================================================== -->
+    <section id="confirmar" class="xp-window">
+      <div class="xp-titlebar">
+        <div class="flex items-center gap-2 truncate">
+          <span>🦋</span>
+          <span class="truncate">Confirmar_Asistencia.msn - Ventana de confirmación con María y Sergio</span>
+        </div>
+        <div class="flex items-center gap-1 flex-shrink-0">
+          <button class="xp-ctrl-btn xp-ctrl-blue">_</button>
+          <button class="xp-ctrl-btn xp-ctrl-blue">□</button>
+          <button class="xp-ctrl-btn xp-ctrl-red" onclick="showXpToast('¡Rellena antes tu confirmación para contar contigo en La Santina! 🍽️')">✕</button>
+        </div>
+      </div>
+
+      <div class="bg-gradient-to-b from-[#d9e8fb] to-[#eef4fc] p-4 sm:p-6">
+        <div class="max-w-3xl mx-auto">
+          
+          <!-- Encabezado alegre -->
+          <div class="bg-white border border-[#8baad6] rounded-lg p-4 mb-5 shadow-sm flex flex-col sm:flex-row items-center gap-4">
+            <div class="text-4xl">💌</div>
+            <div>
+              <h2 class="text-lg sm:text-xl font-bold text-[#10346b]">
+                ¿Contamos contigo el sábado 26 de junio de 2027?
+              </h2>
+              <p class="text-xs sm:text-sm text-gray-700 mt-0.5">
+                Rellena esta ventana de MSN con tu nombre, alergias y cualquier cosa que debamos saber para organizarlo de diez.
+              </p>
+            </div>
+          </div>
+
+          <!-- Formulario RSVP -->
+          <form id="rsvpForm" onsubmit="handleRsvpSubmit(event)" class="bg-white border-2 border-[#7f9db9] rounded-lg p-4 sm:p-6 shadow space-y-4">
+            
+            <!-- 1. Nombre y apellidos -->
+            <div>
+              <label for="guestName" class="block text-xs sm:text-sm font-bold text-[#10346b] mb-1">
+                1. Nombre y apellidos <span class="text-red-600">*</span>
+              </label>
+              <input 
+                type="text" 
+                id="guestName" 
+                required
+                placeholder="Ej: Laura Gómez (o Laura Gómez y Carlos Ruiz si confirmas por los dos)"
+                class="w-full border border-[#7f9db9] focus:border-blue-600 focus:ring-2 focus:ring-blue-200 rounded px-3 py-2 text-sm outline-none"
+              />
+            </div>
+
+            <!-- 2. ¿Vienes al sarao? -->
+            <div>
+              <label for="guestAttending" class="block text-xs sm:text-sm font-bold text-[#10346b] mb-1">
+                2. ¿Vienes al sarao del 26/06/2027? <span class="text-red-600">*</span>
+              </label>
+              <select 
+                id="guestAttending" 
+                class="w-full border border-[#7f9db9] focus:border-blue-600 focus:ring-2 focus:ring-blue-200 rounded px-3 py-2 text-sm bg-white outline-none font-semibold"
+              >
+                <option value="¡SÍ, DE CABEZA! 🎉">🟢 ¡Sí, de cabeza! Allí estaré para comer y bailar 🎉</option>
+                <option value="Solo puedo a una parte (lo explico abajo) 🕒">🟡 Voy, pero solo a comida o solo a El Rancho (lo pongo en observaciones)</option>
+                <option value="No voy a poder ir 😢">🔴 Qué rabia, no voy a poder ir 😢</option>
+              </select>
+            </div>
+
+            <!-- 3. Alergias o intolerancias -->
+            <div>
+              <label for="guestAllergies" class="block text-xs sm:text-sm font-bold text-[#10346b] mb-1">
+                3. Alergias o intolerancias alimentarias 🥗🥜
+              </label>
+              <input 
+                type="text" 
+                id="guestAllergies" 
+                placeholder="Ej: Ninguna / Sin gluten / Vegetariano / Vegano / Alergia a frutos secos..."
+                class="w-full border border-[#7f9db9] focus:border-blue-600 focus:ring-2 focus:ring-blue-200 rounded px-3 py-2 text-sm outline-none"
+              />
+            </div>
+
+            <!-- 4. Observaciones + Emoticonos MSN clicables -->
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <label for="guestNotes" class="block text-xs sm:text-sm font-bold text-[#10346b]">
+                  4. Observaciones (coche, acompañantes, temazo que no puede faltar...) 💬
+                </label>
+              </div>
+
+              <!-- Barra de emoticonos clásicos de MSN Messenger -->
+              <div class="bg-[#eef4fb] border border-b-0 border-[#7f9db9] rounded-t px-2.5 py-1.5 flex flex-wrap items-center gap-1.5 text-xs">
+                <span class="text-gray-600 font-semibold mr-1">Añadir guiño MSN:</span>
+                <button type="button" onclick="insertMsnEmote(' ❤️(L) ')" class="bg-white hover:bg-pink-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Corazón">(L) ❤️</button>
+                <button type="button" onclick="insertMsnEmote(' 😄:D ')" class="bg-white hover:bg-yellow-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Risa">:D 😄</button>
+                <button type="button" onclick="insertMsnEmote(' 😎(H) ')" class="bg-white hover:bg-blue-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Chulo con gafas">(H) 😎</button>
+                <button type="button" onclick="insertMsnEmote(' 🎵(8) ')" class="bg-white hover:bg-green-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Nota musical">(8) 🎵</button>
+                <button type="button" onclick="insertMsnEmote(' 😳:$ ')" class="bg-white hover:bg-red-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Sonrojado">:$ 😳</button>
+                <button type="button" onclick="insertMsnEmote(' 🍻(B) ')" class="bg-white hover:bg-amber-50 border border-gray-300 px-2 py-0.5 rounded font-mono" title="Cerveza">(B) 🍻</button>
+              </div>
+
+              <textarea 
+                id="guestNotes" 
+                rows="3"
+                placeholder="Ej: Tengo 3 huecos libres en el coche saliendo desde Madrid / Voy sin coche / ¡Que suene Sonia y Selena por favor!"
+                class="w-full border border-[#7f9db9] focus:border-blue-600 focus:ring-2 focus:ring-blue-200 rounded-b px-3 py-2 text-sm outline-none"
+              ></textarea>
+            </div>
+
+            <!-- Botón Enviar estilo MSN -->
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <span class="text-xs text-gray-500">
+                🔒 Tu respuesta se guarda en tu navegador y lista para mandárnosla en 1 clic.
+              </span>
+              <button 
+                type="submit" 
+                class="w-full sm:w-auto bg-gradient-to-b from-[#4da0ff] via-[#1f75fe] to-[#0a52c6] hover:brightness-110 text-white font-bold px-6 py-2.5 rounded border border-[#06358a] shadow-md flex items-center justify-center gap-2 text-sm"
+              >
+                <span>📨</span> Enviar confirmación (Alt+S)
+              </button>
+            </div>
+          </form>
+
+          <!-- CAJA DE CONFIRMACIÓN GUARDADA / ENVIADA -->
+          <div id="rsvpSuccessBox" class="hidden mt-5 bg-white border-2 border-green-600 rounded-lg p-4 sm:p-5 shadow-md">
+            <div class="flex items-start gap-3">
+              <div class="text-3xl">🥳</div>
+              <div class="flex-1 min-w-0">
+                <h3 class="font-bold text-green-800 text-base sm:text-lg">
+                  ¡Zumbido de confirmación listo! (L) (8)
+                </h3>
+                <p class="text-xs sm:text-sm text-gray-700 mt-1">
+                  Hemos preparado el resumen de tu confirmación. Pulsa abajo para <strong>enviárnoslo directamente por WhatsApp</strong> o copiarlo al portapapeles para pegárnoslo donde quieras:
+                </p>
+
+                <pre id="rsvpSummaryPreview" class="mt-3 bg-[#f4f8fd] border border-[#9bbbe0] rounded p-3 text-xs sm:text-sm whitespace-pre-wrap font-sans text-gray-900"></pre>
+
+                <div class="mt-4 flex flex-wrap items-center gap-2.5">
+                  <a 
+                    id="whatsappShareBtn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="bg-[#25D366] hover:bg-[#1ebe5a] text-white font-bold text-xs sm:text-sm px-4 py-2 rounded border border-green-800 shadow inline-flex items-center gap-1.5"
+                  >
+                    📲 Mandar confirmación por WhatsApp
+                  </a>
+                  <a 
+                    id="emailShareBtn"
+                    href="#"
+                    class="xp-button !text-xs sm:!text-sm"
+                  >
+                    ✉️ Preparar por Email
+                  </a>
+                  <button 
+                    type="button"
+                    onclick="copyRsvpSummary()"
+                    class="xp-button !text-xs sm:!text-sm"
+                  >
+                    📋 Copiar resumen al portapapeles
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PIE DE PÁGINA RETRO Y2K
+         ========================================================== -->
+    <footer class="text-center py-6">
+      <div class="inline-block xp-window px-5 py-3 bg-[#ece9d8]/95">
+        <p class="font-paint font-bold text-sm sm:text-base text-blue-950">
+          💖 María &amp; Sergio • Sábado 26 de junio de 2027 • Galapagar 💖
+        </p>
+        <p class="text-[11px] text-gray-600 mt-1">
+          Optimizado para Internet Explorer 6.0 (800x600) y corazones dosmileros • Cero bodas serias, 100% ganas de veros.
+        </p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ==========================================================
+       MODAL PANTALLA COMPLETA DEL VISOR DE FOTOS XP
+       ========================================================== -->
+  <div id="photoLightbox" class="fixed inset-0 z-50 bg-black/85 hidden items-center justify-center p-3 sm:p-6">
+    <div class="xp-window w-full max-w-4xl">
+      <div class="xp-titlebar">
+        <span id="lightboxTitle" class="truncate">Vista completa - Preboda María y Sergio</span>
+        <button class="xp-ctrl-btn xp-ctrl-red" onclick="closePhotoFullscreen()">✕</button>
+      </div>
+      <div class="bg-[#15181e] p-3 flex flex-col items-center">
+        <img 
+          id="lightboxImg" 
+          src="" 
+          alt="Vista ampliada" 
+          class="max-h-[74vh] w-auto object-contain"
+        />
+        <div class="mt-3 flex items-center gap-3">
+          <button onclick="changeGalleryPhoto(-1)" class="xp-button">⬅️ Anterior</button>
+          <button onclick="closePhotoFullscreen()" class="xp-button xp-button-primary">Cerrar vista ampliada</button>
+          <button onclick="changeGalleryPhoto(1)" class="xp-button">Siguiente ➡️</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       GLOBO DE NOTIFICACIÓN WINDOWS XP (SUSTITUYE A ALERT)
+       ========================================================== -->
+  <div 
+    id="xpBalloonToast" 
+    class="fixed bottom-12 right-4 z-50 max-w-xs bg-[#ffffe1] border border-black rounded-lg p-3 shadow-xl hidden transition-all"
+    role="status"
+  >
+    <div class="flex items-start justify-between gap-2">
+      <div class="flex items-start gap-2">
+        <span class="text-lg leading-none">💬</span>
+        <div>
+          <div class="text-xs font-bold text-gray-900">Notificación de María y Sergio</div>
+          <p id="xpBalloonText" class="text-xs text-gray-800 mt-0.5 leading-snug"></p>
+        </div>
+      </div>
+      <button onclick="hideXpToast()" class="text-xs font-bold text-gray-500 hover:text-black px-1">✕</button>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       MENÚ INICIO DESPLEGABLE DE WINDOWS XP
+       ========================================================== -->
+  <div id="xpStartMenu" class="fixed bottom-[42px] left-1 z-50 w-72 sm:w-80 xp-window hidden overflow-hidden shadow-2xl">
+    <!-- Cabecera usuario XP -->
+    <div class="xp-titlebar !py-2.5 !px-3">
+      <div class="flex items-center gap-2.5">
+        <img 
+          src="FormatoBueno1.jpg" 
+          alt="Icono usuario" 
+          class="w-10 h-10 rounded border-2 border-white object-cover"
+          onerror="this.onerror=null; this.src='https://placehold.co/60x60/ff66cc/fff?text=M%26S';"
+        />
+        <div>
+          <div class="text-sm font-bold leading-tight">María &amp; Sergio</div>
+          <div class="text-[11px] text-blue-100 font-normal">Sábado 26/06/2027</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lista de accesos del menú Inicio -->
+    <div class="bg-white p-2 space-y-1 text-xs">
+      <a href="#invitacion" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded hover:bg-[#316ac5] hover:text-white transition">
+        <span class="text-xl">🖼️</span>
+        <div>
+          <div class="font-bold">Invitación Oficial</div>
+          <div class="text-[11px] opacity-80">Postal + Chat MSN</div>
+        </div>
+      </a>
+      <a href="#itinerario" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded hover:bg-[#316ac5] hover:text-white transition">
+        <span class="text-xl">🎨</span>
+        <div>
+          <div class="font-bold">Itinerario en MS Paint</div>
+          <div class="text-[11px] opacity-80">14:00 Comida • 17:00 Rancho • 00:00 Casa</div>
+        </div>
+      </a>
+      <a href="#galeria" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded hover:bg-[#316ac5] hover:text-white transition">
+        <span class="text-xl">📸</span>
+        <div>
+          <div class="font-bold">Fotos Preboda.zip</div>
+          <div class="text-[11px] opacity-80">Visor de imágenes XP</div>
+        </div>
+      </a>
+      <a href="#info-util" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded hover:bg-[#316ac5] hover:text-white transition">
+        <span class="text-xl">👟</span>
+        <div>
+          <div class="font-bold">Ropa Cómoda y Coches</div>
+          <div class="text-[11px] opacity-80">Avisos importantes</div>
+        </div>
+      </a>
+      <a href="#transparencia" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded hover:bg-[#316ac5] hover:text-white transition">
+        <span class="text-xl">📊</span>
+        <div>
+          <div class="font-bold">Portal de Transparencia.xls</div>
+          <div class="text-[11px] opacity-80">Regalos emotivos y Excel</div>
+        </div>
+      </a>
+      <hr class="my-1 border-gray-200" />
+      <a href="#confirmar" onclick="closeStartMenu()" class="flex items-center gap-2.5 p-2 rounded bg-pink-50 hover:bg-pink-600 hover:text-white font-bold text-pink-900 transition">
+        <span class="text-xl">🦋</span>
+        <div>Confirmar Asistencia (MSN)</div>
+      </a>
+    </div>
+
+    <!-- Barra inferior Apagar equipo -->
+    <div class="bg-gradient-to-r from-[#1f5ad1] to-[#3f82f5] px-3 py-2 flex items-center justify-between text-white text-xs">
+      <button onclick="triggerBuzz(); closeStartMenu();" class="hover:underline flex items-center gap-1">
+        <span>📳</span> Enviar Zumbido
+      </button>
+      <button onclick="showXpToast('¡No puedes apagar hasta el 26/06/2027 a las 00:00! 😜'); closeStartMenu();" class="hover:underline flex items-center gap-1">
+        <span class="bg-red-600 border border-white rounded-sm px-1 text-[10px]">⏻</span> Apagar sarao
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       BARRA DE TAREAS WINDOWS XP FIJA ABAJO
+       ========================================================== -->
+  <nav class="xp-taskbar" aria-label="Barra de tareas Windows XP">
+    <!-- Botón ¡Inicio! verde -->
+    <button onclick="toggleStartMenu()" class="xp-start-btn" title="Abrir menú ¡Inicio!">
+      <span class="text-lg not-italic">🪟</span>
+      <span>¡Inicio!</span>
+    </button>
+
+    <!-- Pestañas de navegación rápida -->
+    <div class="flex items-center gap-1 px-2 overflow-x-auto no-scrollbar flex-1">
+      <a href="#invitacion" class="xp-task-tab">🖼️ Invitación</a>
+      <a href="#itinerario" class="xp-task-tab">🎨 Plan del Día</a>
+      <a href="#galeria" class="xp-task-tab">📂 Fotos.zip</a>
+      <a href="#info-util" class="xp-task-tab">📝 Info Útil</a>
+      <a href="#transparencia" class="xp-task-tab">📊 Transparencia.xls</a>
+      <a href="#confirmar" class="xp-task-tab !bg-pink-600 hover:!bg-pink-700 !border-pink-900 font-bold">🦋 Confirmar MSN</a>
+    </div>
+
+    <!-- Reloj bandeja del sistema derecha marcando 26/06/2027 -->
+    <div class="xp-tray" onclick="showXpToast('📅 ¡Guárdate el sábado 26 de junio de 2027 a las 14:00h!')" title="Fecha de la celebración">
+      <span class="hidden sm:inline">🔊</span>
+      <span class="hidden sm:inline">🦋</span>
+      <span class="font-bold tracking-tight">26/06/2027</span>
+    </div>
+  </nav>
+
+  <!-- ==========================================================
+       LÓGICA INTERACTIVA COMPLETA (VANILLA JS + WEB AUDIO API)
+       ========================================================== -->
+  <script>
+    /* ----------------------------------------------------------
+       1. NOTIFICACIONES ESTILO GLOBO DE WINDOWS XP (SIN ALERT)
+       ---------------------------------------------------------- */
+    let toastTimeout = null;
+    function showXpToast(message) {
+      const box = document.getElementById('xpBalloonToast');
+      const text = document.getElementById('xpBalloonText');
+      text.textContent = message;
+      box.classList.remove('hidden');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 4200);
+    }
+
+    function hideXpToast() {
+      document.getElementById('xpBalloonToast').classList.add('hidden');
+    }
+
+    /* ----------------------------------------------------------
+       2. MENÚ ¡INICIO! DE WINDOWS XP
+       ---------------------------------------------------------- */
+    function toggleStartMenu() {
+      const menu = document.getElementById('xpStartMenu');
+      menu.classList.toggle('hidden');
+    }
+    function closeStartMenu() {
+      document.getElementById('xpStartMenu').classList.add('hidden');
+    }
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('xpStartMenu');
+      const startBtn = e.target.closest('.xp-start-btn');
+      if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !startBtn) {
+        menu.classList.add('hidden');
+      }
+    });
+
+    /* ----------------------------------------------------------
+       3. DAR LA VUELTA A LA INVITACIÓN (ANVERSO / REVERSO PAINT)
+       ---------------------------------------------------------- */
+    let showingFrontInvite = true;
+    function flipInvitationCard() {
+      const img = document.getElementById('heroInviteImg');
+      const badge = document.getElementById('cardSideBadge');
+      const btnText = document.getElementById('flipBtnText');
+      const winTitle = document.getElementById('heroWindowTitle');
+
+      showingFrontInvite = !showingFrontInvite;
+      if (showingFrontInvite) {
+        img.src = 'FormatoBueno1.jpg';
+        badge.textContent = 'Cara A: Portada Oficial';
+        btnText.textContent = 'Dar la vuelta a la postal (Ver reverso Paint)';
+        winTitle.textContent = 'NUESTRA_BODA_FINAL_FINAL(1).jpg - Visor de bodorrios XP';
+      } else {
+        img.src = 'FormatoBueno2.jpg';
+        badge.textContent = 'Cara B: Reverso Postal Paint';
+        btnText.textContent = 'Volver a la portada (Perrete acuático)';
+        winTitle.textContent = 'detras_postal.bmp - Reverso de nuestra invitación';
+      }
+    }
+
+    /* ----------------------------------------------------------
+       4. CUENTA ATRÁS EN TIEMPO REAL HASTA 26/06/2027 14:00
+       ---------------------------------------------------------- */
+    function updateWeddingCountdown() {
+      // 26 de junio de 2027 a las 14:00 hora local peninsular
+      const weddingDate = new Date('2027-06-26T14:00:00').getTime();
+      const now = new Date().getTime();
+      const diff = weddingDate - now;
+
+      if (diff <= 0) {
+        document.getElementById('cdDays').textContent = '00';
+        document.getElementById('cdHours').textContent = '00';
+        document.getElementById('cdMins').textContent = '00';
+        document.getElementById('cdSecs').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById('cdDays').textContent = String(days).padStart(2, '0');
+      document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cdMins').textContent = String(mins).padStart(2, '0');
+      document.getElementById('cdSecs').textContent = String(secs).padStart(2, '0');
+    }
+
+    /* ----------------------------------------------------------
+       5. ZUMBIDO DE MSN MESSENGER + SONIDO WEB AUDIO API
+       ---------------------------------------------------------- */
+    let audioCtx = null;
+    function getAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playMsnBuzzSound() {
+      try {
+        const ctx = getAudioContext();
+        if (!ctx) return;
+
+        const now = ctx.currentTime;
+        // Efecto vibrante retro tipo zumbido MSN
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(145, now);
+        osc.frequency.linearRampToValueAtTime(95, now + 0.14);
+        osc.frequency.setValueAtTime(155, now + 0.16);
+        osc.frequency.linearRampToValueAtTime(85, now + 0.42);
+
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.46);
+      } catch (err) {
+        // Silencioso si el navegador bloquea audio
+      }
+    }
+
+    function triggerBuzz() {
+      const msnWin = document.getElementById('msnHeroWindow');
+      const desktop = document.getElementById('desktopWrapper');
+      const history = document.getElementById('msnChatHistory');
+
+      playMsnBuzzSound();
+
+      // Reiniciar animación de temblor
+      msnWin.classList.remove('buzzing');
+      desktop.classList.remove('buzzing');
+      void msnWin.offsetWidth;
+      msnWin.classList.add('buzzing');
+      desktop.classList.add('buzzing');
+
+      // Añadir línea "(¡Has enviado un zumbido!)" al chat
+      const msg = document.createElement('div');
+      msg.className = 'text-[#cc3300] font-bold bg-orange-50 border-l-4 border-orange-500 px-2.5 py-1 rounded-r text-xs';
+      msg.textContent = '📳 (¡Has enviado un zumbido!)';
+      history.appendChild(msg);
+
+      // Respuesta automática divertida de los novios
+      setTimeout(() => {
+        const replies = [
+          '¡¡Oye no sacudas tanto la pantalla que se nos cae el velo!! 😂💖',
+          '¡Zumbido recibido! Más te vale venir con zapatos cómodos el 26/06/2027 🕺💃',
+          '¡Deja de mandar zumbidos y confirma asistencia más abajo! 😜🍻'
+        ];
+        const randomReply = replies[Math.floor(Math.random() * replies.length)];
+        const replyDiv = document.createElement('div');
+        replyDiv.innerHTML = `
+          <div class="text-[11px] text-gray-500 font-semibold">mAriA &amp; sErGiO dice:</div>
+          <div class="text-blue-900 font-paint font-bold ml-2">${randomReply}</div>
+        `;
+        history.appendChild(replyDiv);
+        history.scrollTop = history.scrollHeight;
+      }, 500);
+
+      history.scrollTop = history.scrollHeight;
+    }
+
+    function sendQuickMsnReaction(text) {
+      const history = document.getElementById('msnChatHistory');
+      const msg = document.createElement('div');
+      msg.innerHTML = `
+        <div class="text-[11px] text-pink-700 font-semibold">Invitado/a VIP dice:</div>
+        <div class="text-gray-900 font-semibold ml-2">${text}</div>
+      `;
+      history.appendChild(msg);
+      history.scrollTop = history.scrollHeight;
+    }
+
+    /* ----------------------------------------------------------
+       6. REPRODUCTOR WINAMP DE TEMAZOS DOSMILEROS + TONO RETRO
+       ---------------------------------------------------------- */
+    const winampPlaylist = [
+      { title: '1. Las Ketchup - Aserejé.mp3 (03:32) *** TEMAZO OFICIAL ***', time: '03:32' },
+      { title: '2. King Africa - La Bomba.mp3 (03:19) *** SUUAVE ***', time: '03:19' },
+      { title: '3. David Bisbal - Ave María.mp3 (03:31) *** GIRO DE PATADA ***', time: '03:31' },
+      { title: '4. Sonia y Selena - Yo quiero bailar.mp3 (03:38) *** TODA LA NOCHE ***', time: '03:38' },
+      { title: '5. Coyote Dax - No rompas más.mp3 (03:55) *** EN EL RANCHO ***', time: '03:55' }
+    ];
+    let currentTrackIdx = 0;
+    let winampPlaying = true;
+
+    function renderWinampTrack() {
+      const track = winampPlaylist[currentTrackIdx];
+      document.getElementById('winampTrack').textContent = track.title;
+      document.getElementById('winampTime').textContent = track.time;
+    }
+
+    function nextTrack() {
+      currentTrackIdx = (currentTrackIdx + 1) % winampPlaylist.length;
+      renderWinampTrack();
+    }
+
+    function prevTrack() {
+      currentTrackIdx = (currentTrackIdx - 1 + winampPlaylist.length) % winampPlaylist.length;
+      renderWinampTrack();
+    }
+
+    function togglePlayWinamp() {
+      winampPlaying = !winampPlaying;
+      const eq = document.getElementById('winampEq');
+      const status = document.getElementById('winampStatus');
+      if (winampPlaying) {
+        eq.classList.remove('eq-paused');
+        status.textContent = '[PLAYING]';
+      } else {
+        eq.classList.add('eq-paused');
+        status.textContent = '[PAUSED]';
+      }
+    }
+
+    // Pequeña melodía politono años 2000 con Web Audio API
+    function playRetroJingle() {
+      try {
+        const ctx = getAudioContext();
+        if (!ctx) return;
+        const notes = [523.25, 659.25, 783.99, 659.25, 880.00, 783.99];
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'square';
+          osc.frequency.value = freq;
+          const start = ctx.currentTime + idx * 0.13;
+          gain.gain.setValueAtTime(0.08, start);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.11);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(start);
+          osc.stop(start + 0.12);
+        });
+        showXpToast('🎵 Sonando politono Nokia 3310 en honor a los novios');
+      } catch (e) {}
+    }
+
+    /* ----------------------------------------------------------
+       7. LIENZO INTERACTIVO DE MS PAINT (CORAZONES / SPRAY / LÁPIZ)
+       ---------------------------------------------------------- */
+    let paintModeActive = false;
+    let isDrawingPaint = false;
+    let currentPaintColor = '#ff1e8a';
+    let currentPaintStyle = '❤️'; // '❤️', 'spray', 'pencil', '✨', '⭐', '🎵'
+
+    const paintCanvas = document.getElementById('paintOverlayCanvas');
+    const paintContainer = document.getElementById('paintCanvasContainer');
+    const paintCtx = paintCanvas.getContext('2d');
+
+    function resizePaintCanvas() {
+      if (!paintContainer || !paintCanvas) return;
+      // Guardar contenido previo antes de redimensionar
+      const tempCanvas = document.createElement('canvas');
+      tempCanvas.width = paintCanvas.width;
+      tempCanvas.height = paintCanvas.height;
+      if (paintCanvas.width > 0 && paintCanvas.height > 0) {
+        tempCanvas.getContext('2d').drawImage(paintCanvas, 0, 0);
+      }
+
+      paintCanvas.width = paintContainer.clientWidth;
+      paintCanvas.height = paintContainer.clientHeight;
+
+      if (tempCanvas.width > 0 && tempCanvas.height > 0) {
+        paintCtx.drawImage(tempCanvas, 0, 0);
+      }
+    }
+
+    function toggleSprayMode() {
+      paintModeActive = !paintModeActive;
+      updatePaintModeUI();
+    }
+
+    function activateSprayWithTool(tool) {
+      currentPaintStyle = tool;
+      paintModeActive = true;
+      updatePaintModeUI();
+      showXpToast(`🎨 Herramienta Paint activada: arrastra o haz clic en el lienzo blanco.`);
+    }
+
+    function selectPaintTool(name) {
+      toggleSprayMode();
+    }
+
+    function updatePaintModeUI() {
+      const label = document.getElementById('sprayStateLabel');
+      if (paintModeActive) {
+        paintCanvas.classList.remove('pointer-events-none');
+        paintCanvas.classList.add('cursor-crosshair');
+        label.textContent = 'ON (¡Haz clic y pinta en el lienzo!)';
+        label.className = 'text-green-700';
+      } else {
+        paintCanvas.classList.add('pointer-events-none');
+        paintCanvas.classList.remove('cursor-crosshair');
+        label.textContent = 'OFF (Activar)';
+        label.className = 'text-pink-700';
+      }
+    }
+
+    function setPaintColor(hex) {
+      currentPaintColor = hex;
+      document.getElementById('activeColorPreview').style.backgroundColor = hex;
+      if (!paintModeActive) {
+        paintModeActive = true;
+        updatePaintModeUI();
+      }
+    }
+
+    function clearPaintCanvas() {
+      paintCtx.clearRect(0, 0, paintCanvas.width, paintCanvas.height);
+      showXpToast('🧽 Lienzo de Paint limpio como una patena.');
+    }
+
+    function getCanvasCoords(e) {
+      const rect = paintCanvas.getBoundingClientRect();
+      const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+      const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+      return {
+        x: clientX - rect.left,
+        y: clientY - rect.top
+      };
+    }
+
+    function drawOnPaintCanvas(x, y) {
+      if (!paintModeActive) return;
+
+      if (currentPaintStyle === 'spray') {
+        // Efecto aerógrafo clásico de MS Paint
+        paintCtx.fillStyle = currentPaintColor;
+        for (let i = 0; i < 18; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const radius = Math.random() * 16;
+          const px = x + Math.cos(angle) * radius;
+          const py = y + Math.sin(angle) * radius;
+          paintCtx.fillRect(px, py, 2, 2);
+        }
+      } else if (currentPaintStyle === 'pencil') {
+        paintCtx.fillStyle = currentPaintColor;
+        paintCtx.beginPath();
+        paintCtx.arc(x, y, 3, 0, Math.PI * 2);
+        paintCtx.fill();
+      } else {
+        // Estampado de corazoncito / estrellita estilo Paint
+        paintCtx.font = '20px sans-serif';
+        paintCtx.fillStyle = currentPaintColor;
+        paintCtx.fillText(currentPaintStyle, x - 10, y + 8);
+      }
+    }
+
+    paintCanvas.addEventListener('mousedown', (e) => {
+      if (!paintModeActive) return;
+      isDrawingPaint = true;
+      const { x, y } = getCanvasCoords(e);
+      drawOnPaintCanvas(x, y);
+    });
+    paintCanvas.addEventListener('mousemove', (e) => {
+      if (!isDrawingPaint || !paintModeActive) return;
+      const { x, y } = getCanvasCoords(e);
+      if (currentPaintStyle === 'pencil' || currentPaintStyle === 'spray') {
+        drawOnPaintCanvas(x, y);
+      } else if (Math.random() > 0.72) {
+        drawOnPaintCanvas(x, y);
+      }
+    });
+    window.addEventListener('mouseup', () => { isDrawingPaint = false; });
+
+    // Soporte táctil móvil para Paint
+    paintCanvas.addEventListener('touchstart', (e) => {
+      if (!paintModeActive) return;
+      e.preventDefault();
+      isDrawingPaint = true;
+      const { x, y } = getCanvasCoords(e);
+      drawOnPaintCanvas(x, y);
+    }, { passive: false });
+
+    paintCanvas.addEventListener('touchmove', (e) => {
+      if (!isDrawingPaint || !paintModeActive) return;
+      e.preventDefault();
+      const { x, y } = getCanvasCoords(e);
+      if (currentPaintStyle === 'pencil' || currentPaintStyle === 'spray') {
+        drawOnPaintCanvas(x, y);
+      } else if (Math.random() > 0.7) {
+        drawOnPaintCanvas(x, y);
+      }
+    }, { passive: false });
+
+    window.addEventListener('touchend', () => { isDrawingPaint = false; });
+
+    /* ----------------------------------------------------------
+       8. GALERÍA DE FOTOS PREBODA + INVITACIÓN (VISOR WINDOWS XP)
+       ---------------------------------------------------------- */
+    const galleryPhotos = [
+      {
+        src: 'FormatoBueno1.jpg',
+        filename: 'NUESTRA_BODA_FINAL_FINAL(1).jpg',
+        caption: 'La invitación oficial cabalgando hacia el altar acuático sobre nuestro fiel corcel perruno.'
+      },
+      {
+        src: 'Gemini_Generated_Image_1koqis1koqis1koq.jpeg',
+        filename: 'angeles_del_amor_2000.jpg',
+        caption: 'María y Sergio levitando entre las nubes en plan videoclip épico de principios de los 2000.'
+      },
+      {
+        src: 'Gemini_Generated_Image_hn30n1hn30n1hn30.jpeg',
+        filename: 'amor_en_conserva_2027.jpg',
+        caption: 'Metidos en el bote de cristal para conservarnos bien fresquitos hasta el 26/06/2027.'
+      },
+      {
+        src: 'ImagenBolsillo.jpg',
+        filename: 'maria_de_bolsillo.jpg',
+        caption: 'Sergio llevándose a María literalmente en el bolsillo de la chaqueta para no perderla de vista.'
+      },
+      {
+        src: 'FormatoBueno2.jpg',
+        filename: 'detras_postal.bmp',
+        caption: 'El reverso de nuestra postal diseñada con todo el cariño en Microsoft Paint.'
+      }
+    ];
+
+    let currentPhotoIdx = 0;
+    let currentRotation = 0;
+
+    function renderGalleryThumbnails() {
+      const grid = document.getElementById('galleryThumbnails');
+      grid.innerHTML = '';
+      galleryPhotos.forEach((photo, index) => {
+        const isSelected = index === currentPhotoIdx;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => selectGalleryPhoto(index);
+        btn.className = `group p-1.5 rounded border text-left transition flex flex-col items-center ${
+          isSelected 
+            ? 'bg-[#d2e4fc] border-[#316ac5] ring-2 ring-blue-400' 
+            : 'bg-gray-50 border-gray-300 hover:bg-blue-50'
+        }`;
+        btn.innerHTML = `
+          <div class="w-full h-24 bg-gray-900 rounded-sm overflow-hidden flex items-center justify-center p-1">
+            <img 
+              src="${photo.src}" 
+              alt="${photo.filename}" 
+              class="max-w-full max-h-full object-contain group-hover:scale-105 transition"
+              onerror="this.onerror=null; this.src='https://placehold.co/300x220/3b82f6/ffffff?text=${encodeURIComponent(photo.filename)}';"
+            />
+          </div>
+          <span class="mt-1.5 text-[11px] font-medium text-center w-full truncate ${isSelected ? 'text-blue-900 font-bold' : 'text-gray-700'}">
+            ${photo.filename}
+          </span>
+        `;
+        grid.appendChild(btn);
+      });
+    }
+
+    function selectGalleryPhoto(idx) {
+      currentPhotoIdx = idx;
+      currentRotation = 0;
+      const photo = galleryPhotos[currentPhotoIdx];
+      const mainImg = document.getElementById('mainGalleryImage');
+      mainImg.style.transform = `rotate(0deg)`;
+      mainImg.src = photo.src;
+      document.getElementById('mainGalleryFilename').textContent = photo.filename;
+      document.getElementById('mainGalleryCaption').textContent = photo.caption;
+      document.getElementById('viewerFilePath').textContent = `C:\\Documents and Settings\\Maria_y_Sergio\\Mis imágenes\\Preboda_100%_real_no_fake\\${photo.filename}`;
+
+      // Actualizar lightbox si estuviera abierto
+      const lbImg = document.getElementById('lightboxImg');
+      if (lbImg) {
+        lbImg.src = photo.src;
+        document.getElementById('lightboxTitle').textContent = `${photo.filename} - Vista completa`;
+      }
+      renderGalleryThumbnails();
+    }
+
+    function changeGalleryPhoto(step) {
+      const next = (currentPhotoIdx + step + galleryPhotos.length) % galleryPhotos.length;
+      selectGalleryPhoto(next);
+    }
+
+    function rotateGalleryPhoto(deg) {
+      currentRotation = (currentRotation + deg) % 360;
+      document.getElementById('mainGalleryImage').style.transform = `rotate(${currentRotation}deg)`;
+    }
+
+    function openPhotoInViewer(idx) {
+      selectGalleryPhoto(idx);
+      document.getElementById('galeria').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function togglePhotoFullscreen() {
+      const lb = document.getElementById('photoLightbox');
+      const photo = galleryPhotos[currentPhotoIdx];
+      document.getElementById('lightboxImg').src = photo.src;
+      document.getElementById('lightboxTitle').textContent = `${photo.filename} - Visor de imágenes de Windows`;
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+    }
+
+    function closePhotoFullscreen() {
+      const lb = document.getElementById('photoLightbox');
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+    }
+
+    /* ----------------------------------------------------------
+       9. PORTAL DE TRANSPARENCIA EXCEL 2003 + COPIAR CUENTA
+       ---------------------------------------------------------- */
+    function toggleExcelConstruction() {
+      const box = document.getElementById('excelConstructionBox');
+      box.classList.toggle('hidden');
+    }
+
+    function toggleBankDetails() {
+      const box = document.getElementById('bankDetailsBox');
+      box.classList.toggle('hidden');
+    }
+
+    function copyTextFallback(textToCopy, successMsg) {
+      const tempArea = document.createElement('textarea');
+      tempArea.value = textToCopy;
+      tempArea.style.position = 'fixed';
+      tempArea.style.left = '-9999px';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showXpToast(successMsg);
+      } catch (err) {
+        showXpToast('Puedes seleccionarlo y copiarlo manualmente 📋');
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function copyIbanToClipboard() {
+      const iban = document.getElementById('ibanText').textContent.trim();
+      copyTextFallback(iban, '📋 ¡Datos copiados al portapapeles de Windows XP!');
+    }
+
+    /* ----------------------------------------------------------
+       10. FORMULARIO DE CONFIRMACIÓN RSVP (MSN + LOCALSTORAGE)
+       ---------------------------------------------------------- */
+    function insertMsnEmote(emote) {
+      const notes = document.getElementById('guestNotes');
+      notes.value += emote;
+      notes.focus();
+    }
+
+    function buildRsvpMessage(data) {
+      return `🦋 CONFIRMACIÓN BODA MARÍA & SERGIO (26/06/2027) 🦋\n` +
+             `• Nombre: ${data.name}\n` +
+             `• ¿Asiste?: ${data.attending}\n` +
+             `• Alergias/Intolerancias: ${data.allergies || 'Ninguna'}\n` +
+             `• Observaciones: ${data.notes || '¡Con muchas ganas de celebrar!'}`;
+    }
+
+    function renderSavedRsvp(data) {
+      const box = document.getElementById('rsvpSuccessBox');
+      const preview = document.getElementById('rsvpSummaryPreview');
+      const waBtn = document.getElementById('whatsappShareBtn');
+      const mailBtn = document.getElementById('emailShareBtn');
+
+      const summaryText = buildRsvpMessage(data);
+      preview.textContent = summaryText;
+
+      // Enlaces prácticos para enviar en 1 clic por WhatsApp o Email
+      waBtn.href = `https://wa.me/?text=${encodeURIComponent(summaryText)}`;
+      mailBtn.href = `mailto:?subject=${encodeURIComponent('Confirmación Celebración María y Sergio - ' + data.name)}&body=${encodeURIComponent(summaryText)}`;
+
+      box.classList.remove('hidden');
+    }
+
+    function handleRsvpSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('guestName').value.trim();
+      const attending = document.getElementById('guestAttending').value;
+      const allergies = document.getElementById('guestAllergies').value.trim();
+      const notes = document.getElementById('guestNotes').value.trim();
+
+      if (!name) {
+        showXpToast('⚠️ ¡Escribe al menos tu nombre y apellidos en la ventanita!');
+        return;
+      }
+
+      const rsvpData = {
+        name,
+        attending,
+        allergies,
+        notes,
+        savedAt: new Date().toISOString()
+      };
+
+      try {
+        localStorage.setItem('boda_maria_sergio_rsvp', JSON.stringify(rsvpData));
+      } catch (e) {}
+
+      playRetroJingle();
+      renderSavedRsvp(rsvpData);
+      document.getElementById('rsvpSuccessBox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function copyRsvpSummary() {
+      const text = document.getElementById('rsvpSummaryPreview').textContent;
+      copyTextFallback(text, '✅ ¡Confirmación copiada! Ya puedes pegárnosla por WhatsApp.');
+    }
+
+    // Atajo clásico Alt+S de MSN Messenger para enviar confirmación
+    document.addEventListener('keydown', (e) => {
+      if (e.altKey && (e.key === 's' || e.key === 'S')) {
+        const activeEl = document.activeElement;
+        const form = document.getElementById('rsvpForm');
+        if (form.contains(activeEl)) {
+          e.preventDefault();
+          form.requestSubmit();
+        }
+      }
+    });
+
+    /* ----------------------------------------------------------
+       INICIALIZACIÓN AL CARGAR LA PÁGINA
+       ---------------------------------------------------------- */
+    window.addEventListener('load', () => {
+      updateWeddingCountdown();
+      setInterval(updateWeddingCountdown, 1000);
+
+      renderWinampTrack();
+      renderGalleryThumbnails();
+      resizePaintCanvas();
+
+      // Recuperar confirmación previa de localStorage si existe
+      try {
+        const saved = localStorage.getItem('boda_maria_sergio_rsvp');
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          document.getElementById('guestName').value = parsed.name || '';
+          if (parsed.attending) document.getElementById('guestAttending').value = parsed.attending;
+          document.getElementById('guestAllergies').value = parsed.allergies || '';
+          document.getElementById('guestNotes').value = parsed.notes || '';
+          renderSavedRsvp(parsed);
+        }
+      } catch (e) {}
+    });
+
+    window.addEventListener('resize', resizePaintCanvas);
+  </script>
+</body>
+</html>
